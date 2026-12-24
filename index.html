@@ -158,7 +158,7 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 
 // የAgora App ID እዚህ ያስገቡ (32-character hex)
-const AGORA_APP_ID = "YOUR_AGORA_APP_ID";
+const AGORA_APP_ID = "3cb1bf5d63344f44bb0d0a8ead840b60";
 const AGORA_CHANNEL = "etm-room-1";
 const agoraClient = window.AgoraRTC ? AgoraRTC.createClient({ mode: "live", codec: "vp8" }) : null;
 let agoraTracks = { audioTrack: null, videoTrack: null };
