@@ -157,7 +157,8 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
 
-const AGORA_APP_ID = "YOUR_AGORA_APP_ID";
+const AGORA_APP_ID = "const AGORA_APP_ID = "YOUR_AGORA_APP_ID";
+";
 const AGORA_CHANNEL = "etm-room-1";
 const agoraClient = window.AgoraRTC ? AgoraRTC.createClient({ mode: "live", codec: "vp8" }) : null;
 let agoraTracks = { audioTrack: null, videoTrack: null };
