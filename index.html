@@ -157,14 +157,18 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
 
-const AGORA_APP_ID = "const AGORA_APP_ID = "YOUR_AGORA_APP_ID";
-";
+// የAgora App ID እዚህ ያስገቡ (32-character hex)
+const AGORA_APP_ID = "YOUR_AGORA_APP_ID";
 const AGORA_CHANNEL = "etm-room-1";
 const agoraClient = window.AgoraRTC ? AgoraRTC.createClient({ mode: "live", codec: "vp8" }) : null;
 let agoraTracks = { audioTrack: null, videoTrack: null };
 let agoraFacingMode = "user";
 let agoraMicMuted = false;
 let agoraJoinedRole = null;
+
+function hasValidAgoraAppId() {
+  return typeof AGORA_APP_ID === "string" && /^[0-9a-fA-F]{32}$/.test(AGORA_APP_ID.trim());
+}
 
 async function fetchAgoraToken(channel, uid, role) {
   return null;
@@ -214,8 +218,8 @@ if (agoraClient) {
 }
 
 window.joinAgoraHost = async function() {
-  if (!agoraClient || AGORA_APP_ID === "YOUR_AGORA_APP_ID") {
-    toast("መጀመሪያ AGORA_APP_IDን በኮዱ ውስጥ ያስገቡ");
+  if (!agoraClient || !hasValidAgoraAppId()) {
+    toast("መጀመሪያ ትክክለኛ AGORA_APP_ID (32 ፊደል) በኮዱ ውስጥ ያስገቡ");
     return;
   }
   try {
@@ -223,7 +227,7 @@ window.joinAgoraHost = async function() {
     await agoraClient.setClientRole("host");
     const uid = Math.floor(Math.random() * 100000);
     const token = await fetchAgoraToken(AGORA_CHANNEL, uid, "publisher");
-    await agoraClient.join(AGORA_APP_ID, AGORA_CHANNEL, token, uid);
+    await agoraClient.join(AGORA_APP_ID.trim(), AGORA_CHANNEL, token, uid);
 
     agoraTracks.audioTrack = await AgoraRTC.createMicrophoneAudioTrack();
     agoraTracks.videoTrack = await AgoraRTC.createCameraVideoTrack({ facingMode: agoraFacingMode });
@@ -251,8 +255,8 @@ window.joinAgoraHost = async function() {
 };
 
 window.joinAgoraViewer = async function() {
-  if (!agoraClient || AGORA_APP_ID === "YOUR_AGORA_APP_ID") {
-    toast("መጀመሪያ AGORA_APP_IDን በኮዱ ውስጥ ያስገቡ");
+  if (!agoraClient || !hasValidAgoraAppId()) {
+    toast("መጀመሪያ ትክክለኛ AGORA_APP_ID (32 ፊደል) በኮዱ ውስጥ ያስገቡ");
     return;
   }
   try {
@@ -260,7 +264,7 @@ window.joinAgoraViewer = async function() {
     await agoraClient.setClientRole("audience");
     const uid = Math.floor(Math.random() * 100000);
     const token = await fetchAgoraToken(AGORA_CHANNEL, uid, "audience");
-    await agoraClient.join(AGORA_APP_ID, AGORA_CHANNEL, token, uid);
+    await agoraClient.join(AGORA_APP_ID.trim(), AGORA_CHANNEL, token, uid);
 
     agoraJoinedRole = "viewer";
     isLive = true;
@@ -277,7 +281,6 @@ window.switchAgoraCamera = async function() {
   if (!agoraTracks.videoTrack) return;
   agoraFacingMode = agoraFacingMode === "user" ? "environment" : "user";
   try {
-    await agoraTracks.videoTrack.setDeviceId?.(undefined);
     await agoraClient.unpublish(agoraTracks.videoTrack);
     agoraTracks.videoTrack.stop();
     agoraTracks.videoTrack.close();
