@@ -7,8 +7,8 @@
 <title>ETM LIVE — Short Video & Live Platform</title>
 <style>
 :root{--bg:#090b12;--panel:#151a28;--panel2:#1d2434;--muted:#9aa3b5;--pink:#ff2868;--cyan:#20d8e8;--line:#2a3245;--white:#f7f8fc;--green:#24c78a}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,"Noto Sans Ethiopic",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;color:inherit}.app{max-width:520px;margin:auto;min-height:100vh;background:#0b0e17;position:relative;padding-bottom:78px;overflow:hidden}.top{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:#0b0e17;position:sticky;top:0;z-index:8;border-bottom:1px solid #171d2b}.brand{font-size:22px;font-weight:900;letter-spacing:1px}.brand span{color:var(--pink)}.top-actions{display:flex;gap:8px}.pill{background:#20283a;border-radius:22px;padding:8px 12px;font-size:13px;position:relative}.badge{background:var(--pink);color:#fff;font-size:10px;font-weight:900;border-radius:99px;padding:2px 6px;margin-left:4px;display:inline-block}.page{display:none;min-height:calc(100vh - 140px)}.page.active{display:block}.section{padding:17px}.section h2{margin:4px 0 16px;font-size:22px}.muted{color:var(--muted)}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px;margin-bottom:13px}.row{display:flex;align-items:center;gap:12px}.space{justify-content:space-between}.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#ffb34d,#ed2b75,#20d8e8);display:grid;place-items:center;font-weight:900;flex-shrink:0;overflow:hidden;position:relative}.avatar img{width:100%;height:100%;object-fit:cover;display:block}.btn{background:var(--pink);border-radius:22px;padding:10px 16px;font-weight:700}.btn.secondary{background:#293247}.btn.cyan{background:#13b9c9;color:#061319}.btn.ghost{background:transparent;border:1px solid var(--line)}.btn:disabled{opacity:.4;cursor:not-allowed}.feed-tabs{display:flex;gap:23px;justify-content:center;padding:13px 0;color:#9da4b4;font-weight:700}.feed-tabs span{cursor:pointer}.feed-tabs .selected{color:white;position:relative}.feed-tabs .selected:after{content:"";height:3px;width:24px;background:white;position:absolute;bottom:-9px;left:calc(50% - 12px);border-radius:4px}.video-card{height:min(72vh,720px);min-height:470px;background:#171b29;position:relative;overflow:hidden}.video-card video{width:100%;height:100%;object-fit:cover;background:#111}.video-placeholder{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:linear-gradient(145deg,#20283d,#111522 55%,#35152b)}.placeholder-inner{max-width:280px}.playmark{font-size:64px;margin-bottom:12px}.video-placeholder h2{margin:0 0 8px}.video-placeholder p{color:#c1c6d2;line-height:1.5}.video-top{position:absolute;top:14px;left:15px;right:15px;display:flex;justify-content:space-between;align-items:center;text-shadow:0 1px 5px #000}.live-tag{background:#f21f59;padding:6px 11px;border-radius:8px;font-weight:bold;font-size:12px}.video-caption{position:absolute;left:15px;bottom:17px;right:75px;text-shadow:0 1px 4px #000}.video-caption strong{display:block;margin-bottom:7px}.video-caption p{margin:0;font-size:14px;line-height:1.4}.video-actions{position:absolute;right:12px;bottom:20px;display:flex;flex-direction:column;gap:16px;align-items:center;text-shadow:0 1px 5px #000}.action{background:transparent;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px}.action .ico{font-size:27px}.action.liked .ico{color:var(--pink)}.bottom-nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);height:70px;background:#101420;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;z-index:10}.nav-btn{background:transparent;color:#9ba2b2;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;min-width:58px;position:relative}.nav-btn .ico{font-size:23px}.nav-btn.active{color:white}.nav-btn.upload .ico{background:linear-gradient(90deg,var(--cyan),var(--pink));color:white;border-radius:9px;padding:2px 14px;font-size:25px}.nav-dot{position:absolute;top:2px;right:12px;min-width:16px;height:16px;border-radius:99px;background:var(--pink);color:#fff;font-size:10px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 4px}input,textarea,select{width:100%;background:#0c111c;border:1px solid #343b4d;border-radius:12px;color:white;padding:12px;outline:none;margin:7px 0}textarea{resize:vertical;min-height:75px}.stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin:19px 0}.stats b{font-size:20px;display:block}.stats span{font-size:12px;color:var(--muted)}.profile-head{text-align:center;padding:23px 18px 12px}.avatar-wrap{position:relative;width:88px;height:88px;margin:0 auto 10px;cursor:pointer}.avatar-wrap .avatar{width:88px;height:88px;font-size:25px}.avatar-edit{position:absolute;right:0;bottom:0;width:30px;height:30px;border-radius:50%;background:var(--pink);border:2px solid #0b0e17;color:#fff;display:grid;place-items:center;font-size:14px;box-shadow:0 2px 8px #0008}.grid-videos{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.tile{aspect-ratio:3/4;background:linear-gradient(145deg,#26344c,#4d1d43);display:flex;align-items:end;padding:8px;font-size:12px;overflow:hidden}.gift-grid,.coin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0}.gift,.coin{background:#222a3a;border:1px solid #343d50;border-radius:13px;padding:12px 5px;text-align:center}.gift .emoji,.coin .emoji{font-size:28px;display:block;margin-bottom:5px}.gift small,.coin small{color:#b9c0ce}.live-screen{height:48vh;min-height:320px;border-radius:17px;background:radial-gradient(circle at 50% 30%,#35466d,#171a2a 60%,#090b12);display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}.live-screen:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent,#ff286822,transparent)}.live-content{z-index:1}.live-content .big{font-size:60px}.live-chat{height:110px;overflow:auto;background:#111622;border-radius:12px;padding:10px;margin:10px 0;font-size:13px}.notice{font-size:12px;color:#aab2c3;line-height:1.55}.empty{text-align:center;padding:35px 20px;color:var(--muted)}.menu-btn{font-size:25px;background:transparent;padding:5px 8px}.menu-list{display:grid;gap:8px}.menu-item{display:flex;align-items:center;gap:13px;text-align:left;width:100%;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:13px;font-weight:600}.menu-item span:first-child{font-size:21px;width:28px;text-align:center}.menu-item .arrow{margin-left:auto;color:var(--muted)}.back{background:transparent;color:var(--cyan);padding:6px 0 14px;font-weight:700}.switch-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.switch-row:last-child{border-bottom:0}.switch{width:48px;height:27px;border-radius:20px;background:#424a5b;padding:3px;flex-shrink:0}.switch:after{content:"";display:block;width:21px;height:21px;background:white;border-radius:50%;transition:.15s}.switch.on{background:var(--green)}.switch.on:after{transform:translateX(21px)}.overlay{display:none;position:fixed;inset:0;background:#0009;z-index:30;align-items:flex-end;justify-content:center}.overlay.show{display:flex}.sheet{width:min(520px,100%);max-height:85vh;overflow:auto;background:#141a28;border:1px solid var(--line);border-radius:22px 22px 0 0;padding:20px}.sheet-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.close{background:#293247;border-radius:50%;width:34px;height:34px;font-size:20px}.toast{position:fixed;bottom:87px;left:50%;transform:translateX(-50%);background:#f5f6fa;color:#10131a;padding:11px 17px;border-radius:25px;z-index:40;display:none;box-shadow:0 5px 25px #0008;max-width:90%;text-align:center}.history-row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}.history-row:last-child{border:0}.tag{font-size:11px;color:#8fe4c3;background:#164332;padding:4px 8px;border-radius:20px}.danger{color:#ff7b91}.small{font-size:12px}.profile-toolbar{display:flex;justify-content:flex-end;padding:8px 14px 0}.searchline{display:flex;gap:8px}.searchline input{margin:0}.notice-box{background:#252235;border:1px solid #51405d;padding:12px;border-radius:12px;font-size:12px;line-height:1.5;color:#d7cce5}
-.inbox-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}.tab-btn{background:#1b2233;border:1px solid var(--line);border-radius:12px;padding:10px;font-weight:700;color:var(--muted)}.tab-btn.active{background:var(--pink);border-color:var(--pink);color:#fff}.chat-item{cursor:pointer}.chat-item:hover{border-color:#445271}.chat-box{background:#0e1320;border:1px solid var(--line);border-radius:14px;padding:12px;height:280px;overflow:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}.msg{max-width:80%;padding:9px 12px;border-radius:14px;font-size:13px;line-height:1.4}.msg.me{align-self:flex-end;background:var(--pink);color:#fff;border-bottom-right-radius:4px}.msg.them{align-self:flex-start;background:#232b3e;color:#fff;border-bottom-left-radius:4px}.msg small{display:block;font-size:10px;opacity:.75;margin-top:4px}.chat-input-row{display:flex;gap:8px;align-items:center}.chat-input-row input{margin:0;flex:1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,"Noto Sans Ethiopic",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;color:inherit}.app{max-width:520px;margin:auto;min-height:100vh;background:#0b0e17;position:relative;padding-bottom:78px;overflow:hidden}.top{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:#0b0e17;position:sticky;top:0;z-index:8;border-bottom:1px solid #171d2b}.brand{font-size:22px;font-weight:900;letter-spacing:1px}.brand span{color:var(--pink)}.top-actions{display:flex;gap:8px}.pill{background:#20283a;border-radius:22px;padding:8px 12px;font-size:13px;position:relative}.badge{background:var(--pink);color:#fff;font-size:10px;font-weight:900;border-radius:99px;padding:2px 6px;margin-left:4px;display:inline-block}.page{display:none;min-height:calc(100vh - 140px)}.page.active{display:block}.section{padding:17px}.section h2{margin:4px 0 16px;font-size:22px}.muted{color:var(--muted)}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px;margin-bottom:13px}.row{display:flex;align-items:center;gap:12px}.space{justify-content:space-between}.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#ffb34d,#ed2b75,#20d8e8);display:grid;place-items:center;font-weight:900;flex-shrink:0;overflow:hidden;position:relative}.avatar img{width:100%;height:100%;object-fit:cover;display:block}.btn{background:var(--pink);border-radius:22px;padding:10px 16px;font-weight:700}.btn.secondary{background:#293247}.btn.cyan{background:#13b9c9;color:#061319}.btn.ghost{background:transparent;border:1px solid var(--line)}.btn:disabled{opacity:.4;cursor:not-allowed}.feed-tabs{display:flex;gap:23px;justify-content:center;padding:13px 0;color:#9da4b4;font-weight:700}.feed-tabs span{cursor:pointer}.feed-tabs .selected{color:white;position:relative}.feed-tabs .selected:after{content:"";height:3px;width:24px;background:white;position:absolute;bottom:-9px;left:calc(50% - 12px);border-radius:4px}.video-card{height:min(72vh,720px);min-height:470px;background:#171b29;position:relative;overflow:hidden}.video-card video{width:100%;height:100%;object-fit:cover;background:#111}.video-placeholder{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:linear-gradient(145deg,#20283d,#111522 55%,#35152b)}.placeholder-inner{max-width:280px}.playmark{font-size:64px;margin-bottom:12px}.video-placeholder h2{margin:0 0 8px}.video-placeholder p{color:#c1c6d2;line-height:1.5}.video-top{position:absolute;top:14px;left:15px;right:15px;display:flex;justify-content:space-between;align-items:center;text-shadow:0 1px 5px #000}.live-tag{background:#f21f59;padding:6px 11px;border-radius:8px;font-weight:bold;font-size:12px}.video-caption{position:absolute;left:15px;bottom:17px;right:75px;text-shadow:0 1px 4px #000}.video-caption strong{display:block;margin-bottom:7px}.video-caption p{margin:0;font-size:14px;line-height:1.4}.video-actions{position:absolute;right:12px;bottom:20px;display:flex;flex-direction:column;gap:16px;align-items:center;text-shadow:0 1px 5px #000}.action{background:transparent;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px}.action .ico{font-size:27px}.action.liked .ico{color:var(--pink)}.bottom-nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);height:70px;background:#101420;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;z-index:10}.nav-btn{background:transparent;color:#9ba2b2;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;min-width:58px;position:relative}.nav-btn .ico{font-size:23px}.nav-btn.active{color:white}.nav-btn.upload .ico{background:linear-gradient(90deg,var(--cyan),var(--pink));color:white;border-radius:9px;padding:2px 14px;font-size:25px}.nav-dot{position:absolute;top:2px;right:12px;min-width:16px;height:16px;border-radius:99px;background:var(--pink);color:#fff;font-size:10px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 4px}input,textarea,select{width:100%;background:#0c111c;border:1px solid #343b4d;border-radius:12px;color:white;padding:12px;outline:none;margin:7px 0}textarea{resize:vertical;min-height:75px}.stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin:19px 0}.stats b{font-size:20px;display:block}.stats span{font-size:12px;color:var(--muted)}.profile-head{text-align:center;padding:23px 18px 12px}.avatar-wrap{position:relative;width:88px;height:88px;margin:0 auto 10px;cursor:pointer}.avatar-wrap .avatar{width:88px;height:88px;font-size:25px}.avatar-edit{position:absolute;right:0;bottom:0;width:30px;height:30px;border-radius:50%;background:var(--pink);border:2px solid #0b0e17;color:#fff;display:grid;place-items:center;font-size:14px;box-shadow:0 2px 8px #0008}.grid-videos{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.tile{aspect-ratio:3/4;background:linear-gradient(145deg,#26344c,#4d1d43);display:flex;align-items:end;padding:8px;font-size:12px;overflow:hidden}.gift-grid,.coin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0}.gift,.coin{background:#222a3a;border:1px solid #343d50;border-radius:13px;padding:12px 5px;text-align:center}.gift .emoji,.coin .emoji{font-size:28px;display:block;margin-bottom:5px}.gift small,.coin small{color:#b9c0ce}.live-screen{height:48vh;min-height:320px;border-radius:17px;background:radial-gradient(circle at 50% 30%,#35466d,#171a2a 60%,#090b12);display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}.live-screen:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent,#ff286822,transparent)}.live-content{z-index:1}.live-content .big{font-size:60px}.live-chat{height:110px;overflow:auto;background:#111622;border-radius:12px;padding:10px;margin:10px 0;font-size:13px}.notice{font-size:12px;color:#aab2c3;line-height:1.55}.empty{text-align:center;padding:35px 20px;color:var(--muted)}.menu-btn{font-size:25px;background:transparent;padding:5px 8px}.menu-list{display:grid;gap:8px}.menu-item{display:flex;align-items:center;gap:13px;text-align:left;width:100%;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:13px;font-weight:600}.menu-item span:first-child{font-size:21px;width:28px;text-align:center}.menu-item .arrow{margin-left:auto;color:var(--muted)}.back{background:transparent;color:var(--cyan);padding:6px 0 14px;font-weight:700}.switch-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.switch-row:last-child{border-bottom:0}.switch{width:48px;height:27px;border-radius:20px;background:#424a5b;padding:3px;flex-shrink:0}.switch:after{content:"";display:block;width:21px;height:21px;background:white;border-radius:50%;transition:.15s}.switch.on{background:var(--green)}.switch.on:after{transform:translateX(21px)}.overlay{display:none;position:fixed;inset:0;background:#0009;z-index:30;align-items:flex-end;justify-content:center}.overlay.show{display:flex}.sheet{width:min(520px,100%);max-height:85vh;overflow:auto;background:#141a28;border:1px solid var(--line);border-radius:22px 22px 0 0;padding:20px}.sheet-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.close{background:#293247;border-radius:50%;width:34px;height:34px;font-size:20px}.toast{position:fixed;bottom:87px;left:50%;transform:translateX(-50%);background:#f5f6fa;color:#10131a;padding:11px 17px;border-radius:25px;z-index:40;display:none;box-shadow:0 5px 25px #0008;max-width:90%;text-align:center}.history-row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}.history-row:last-child{border:0}.danger{color:#ff7b91}.small{font-size:12px}.profile-toolbar{display:flex;justify-content:space-between;align-items:center;padding:8px 14px 0}.searchline{display:flex;gap:8px}.searchline input{margin:0}.notice-box{background:#252235;border:1px solid #51405d;padding:12px;border-radius:12px;font-size:12px;line-height:1.5;color:#d7cce5}
+.inbox-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}.tab-btn{background:#1b2233;border:1px solid var(--line);border-radius:12px;padding:10px;font-weight:700;color:var(--muted)}.tab-btn.active{background:var(--pink);border-color:var(--pink);color:#fff}.chat-item{cursor:pointer}.chat-item:hover{border-color:#445271}.chat-box{background:#0e1320;border:1px solid var(--line);border-radius:14px;padding:12px;height:280px;overflow:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}.msg{max-width:80%;padding:9px 12px;border-radius:14px;font-size:13px;line-height:1.4}.msg.me{align-self:flex-end;background:var(--pink);color:#fff;border-bottom-right-radius:4px}.msg.them{align-self:flex-start;background:#232b3e;color:#fff;border-bottom-left-radius:4px}.msg small{display:block;font-size:10px;opacity:.75;margin-top:4px}.chat-input-row{display:flex;gap:8px;align-items:center}.chat-input-row input{margin:0;flex:1}.auth-chip{font-size:11px;padding:5px 10px;border-radius:99px;background:#1b2538;border:1px solid var(--line)}
 @media(min-width:700px){body{padding:20px 0}.app{border:1px solid #242b3b;border-radius:22px;min-height:calc(100vh - 40px)}.bottom-nav{bottom:20px;border-radius:0 0 22px 22px}}
 </style>
 </head>
@@ -22,11 +22,11 @@
 <div class="section"><div class="row space"><span class="muted">በቅርቡ የተለቀቁ ቪዲዮዎች</span><button class="btn secondary" onclick="showPage('upload')">＋ Upload</button></div><div id="recentVideos" class="card empty">ገና ቪዲዮ አልተለቀቀም።</div></div>
 </section>
 
-<section id="friends" class="page section"><h2>👥 Friends</h2><div class="searchline"><input id="friendSearch" placeholder="ተጠቃሚ ፈልግ..."><button class="btn" onclick="toast('የተጠቃሚ ፍለጋ Backend ሲገናኝ ይሰራል')">Search</button></div><div class="card row"><div class="avatar">E</div><div style="flex:1"><b>ETM Community</b><div class="muted">አዲስ ፈጣሪዎችን ይከተሉ</div></div><button class="btn" onclick="followDemo()">Follow</button></div><div class="empty">የጓደኞች ዝርዝር ከBackend ጋር ሲገናኝ ይታያል።</div></section>
+<section id="friends" class="page section"><h2>👥 Friends</h2><div class="searchline"><input id="friendSearch" placeholder="ተጠቃሚ ፈልግ..."><button class="btn" onclick="toast('የተጠቃሚ ፍለጋ በቅርብ ጊዜ ይታከላል')">Search</button></div><div class="card row"><div class="avatar">E</div><div style="flex:1"><b>ETM Community</b><div class="muted">አዲስ ፈጣሪዎችን ይከተሉ</div></div><button class="btn" onclick="followDemo()">Follow</button></div><div class="empty">የጓደኞች ዝርዝር ከመለያ ጋር ይመሳሰላል።</div></section>
 
-<section id="upload" class="page section"><h2>＋ ቪዲዮ ልቀቅ</h2><div class="card"><label>ከስልክዎ ቪዲዮ ይምረጡ</label><input id="videoFile" type="file" accept="video/*"><label>መግለጫ / Caption</label><textarea id="caption" placeholder="ስለ ቪዲዮው ጥቂት ይጻፉ..."></textarea><label class="row"><input id="commentsAllowed" type="checkbox" checked style="width:auto"> ኮሜንት እንዲፈቀድ</label><button class="btn" style="width:100%" onclick="publishVideo()">Publish Video</button><p class="notice">ቪዲዮዎች በአሁኑ ጊዜ በዚህ መሣሪያ ላይ ብቻ ይታያሉ። ለሁሉም ተጠቃሚዎች እንዲታይ Storage/Backend ያስፈልጋል።</p></div></section>
+<section id="upload" class="page section"><h2>＋ ቪዲዮ ልቀቅ</h2><div class="card"><label>ከስልክዎ ቪዲዮ ይምረጡ</label><input id="videoFile" type="file" accept="video/*"><label>መግለጫ / Caption</label><textarea id="caption" placeholder="ስለ ቪዲዮው ጥቂት ይጻፉ..."></textarea><label class="row"><input id="commentsAllowed" type="checkbox" checked style="width:auto"> ኮሜንት እንዲፈቀድ</label><button class="btn" style="width:100%" onclick="publishVideo()">Publish Video</button><p class="notice">የቪዲዮ መዝገብ በFirestore ይቀመጣል፤ የፋይሉ ቀጥታ ማጫወቻ ለሁሉም ሰው እንዲታይ Storage/CDN URL ያስፈልጋል።</p></div></section>
 
-<section id="live" class="page section"><h2>🔴 LIVE Room</h2><div class="live-screen"><div class="live-content"><div class="big" id="liveIcon">📡</div><h2 id="liveTitle">ETM LIVE</h2><p class="muted">የቀጥታ ስርጭት ክፍል</p><button class="btn" id="liveToggle" onclick="toggleLive()">Start LIVE</button></div></div><div class="row space" style="margin-top:13px"><b>🎁 ጊፍት ላክ</b><span class="pill">💎 <b id="liveCoins">0</b> coins</span></div><div class="gift-grid" id="giftGrid"></div><div class="live-chat" id="liveChat">ETM LIVE እንኳን በደህና መጡ።<br></div><p class="notice">እውነተኛ የቀጥታ ስርጭት (ካሜራ/ስትሪም) ለማስጀመር LiveKit/Agora ወይም WebRTC መገናኘት አለበት።</p></section>
+<section id="live" class="page section"><h2>🔴 LIVE Room</h2><div class="live-screen"><div class="live-content"><div class="big" id="liveIcon">📡</div><h2 id="liveTitle">ETM LIVE</h2><p class="muted">የቀጥታ ስርጭት ክፍል</p><button class="btn" id="liveToggle" onclick="toggleLive()">Start LIVE</button></div></div><div class="row space" style="margin-top:13px"><b>🎁 ጊፍት ላክ</b><span class="pill">💎 <b id="liveCoins">0</b> coins</span></div><div class="gift-grid" id="giftGrid"></div><div class="live-chat" id="liveChat">ETM LIVE እንኳን በደህና መጡ።<br></div><p class="notice">እውነተኛ የካሜራ LIVE ስርጭት ለማስጀመር LiveKit/Agora ወይም WebRTC ያስፈልጋል።</p></section>
 
 <section id="inbox" class="page section">
   <div class="row space">
@@ -51,7 +51,10 @@
 </section>
 
 <section id="profile" class="page">
-  <div class="profile-toolbar"><button class="menu-btn" aria-label="Profile menu" onclick="showPage('menu')">☰</button></div>
+  <div class="profile-toolbar">
+    <span class="auth-chip muted" id="authStatusChip">Guest / Local</span>
+    <button class="menu-btn" aria-label="Profile menu" onclick="showPage('menu')">☰</button>
+  </div>
   <div class="profile-head">
     <div class="avatar-wrap" onclick="triggerProfilePhoto()" title="የፕሮፋይል ፎቶ ቀይር">
       <div class="avatar" id="profileAvatar">ETM</div>
@@ -66,7 +69,10 @@
       <div><b id="followers">0</b><span>Followers</span></div>
       <div><b id="profileLikes">0</b><span>Likes</span></div>
     </div>
-    <button class="btn secondary" onclick="openEditProfile()">✎ Edit profile</button>
+    <div class="row" style="justify-content:center;flex-wrap:wrap">
+      <button class="btn secondary" onclick="openEditProfile()">✎ Edit profile</button>
+      <button class="btn cyan" id="authBtn" onclick="openAuthModal()">Sign in / Register</button>
+    </div>
   </div>
   <div class="section"><div class="row space"><b>My Videos</b><span class="muted">Posts</span></div><div id="profileVideos" class="grid-videos"><div class="tile">ETM</div><div class="tile">＋</div><div class="tile">🎬</div></div></div>
 </section>
@@ -81,19 +87,19 @@
 <button class="menu-item" onclick="showPage('about')"><span>ℹ️</span><span>About ETM LIVE</span><span class="arrow">›</span></button>
 </div></section>
 
-<section id="earnings" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>💰 Gifts & Earnings</h2><div class="card"><div class="muted">የተቀበሉት የGift ነጥቦች</div><div style="font-size:36px;font-weight:900;margin:8px 0" id="earnedCoins">0 💎</div><div class="notice">እውነተኛ የገንዘብ መውጣት/ክፍያ ከBackend ጋር ሲገናኝ ይሰራል።</div></div><div class="card"><b>የተቀበሉት Gifts ታሪክ</b><div id="receivedHistory" class="muted" style="margin-top:10px">ገና Gift አልተቀበሉም።</div></div><button class="btn secondary" style="width:100%" onclick="toast('የPayout ስርዓት ከBackend ጋር ሲገናኝ ይሰራል')">Payout information</button></section>
+<section id="earnings" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>💰 Gifts & Earnings</h2><div class="card"><div class="muted">የተቀበሉት የGift ነጥቦች</div><div style="font-size:36px;font-weight:900;margin:8px 0" id="earnedCoins">0 💎</div><div class="notice">እውነተኛ የገንዘብ መውጣት/ክፍያ የተረጋገጠ Backend እና ክፍያ ፈቃድ ይጠይቃል።</div></div><div class="card"><b>የተቀበሉት Gifts ታሪክ</b><div id="receivedHistory" class="muted" style="margin-top:10px">ገና Gift አልተቀበሉም።</div></div><button class="btn secondary" style="width:100%" onclick="toast('Payout ስርዓት በቅርብ ጊዜ ይታከላል')">Payout information</button></section>
 
-<section id="coins" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>💎 Coin Center</h2><div class="card" style="text-align:center"><div class="muted">የእኔ Coins</div><div id="coinBalance" style="font-size:38px;font-weight:900;margin:8px">0</div><div class="notice">እውነተኛ ግዢ ከክፍያ መግቢያ (Payment Gateway) ጋር ሲገናኝ ይሰራል።</div></div><b>የCoin ጥቅሎች</b><div class="coin-grid" id="coinGrid"></div><div class="notice-box"><b>የዋጋ መረጃ</b><br>10,000 coins ስንት ብር እንደሚሆን በዚህ ጊዜ የተረጋገጠ የETM LIVE ዋጋ የለም።</div></section>
+<section id="coins" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>💎 Coin Center</h2><div class="card" style="text-align:center"><div class="muted">የእኔ Coins</div><div id="coinBalance" style="font-size:38px;font-weight:900;margin:8px">0</div><div class="notice">በመለያህ ከገባህ ኮይኖች በFirestore ይመሳሰላሉ።</div></div><b>የCoin ጥቅሎች</b><div class="coin-grid" id="coinGrid"></div><div class="notice-box"><b>የዋጋ መረጃ</b><br>10,000 coins ስንት ብር እንደሚሆን በዚህ ጊዜ የተረጋገጠ የETM LIVE ዋጋ የለም።</div></section>
 
-<section id="settings" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>⚙️ Settings</h2><div class="card"><div class="switch-row"><span>Push notifications</span><button class="switch on" onclick="toggleSwitch(this,'Push notifications')"></button></div><div class="switch-row"><span>Sound effects</span><button class="switch" onclick="toggleSwitch(this,'Sound effects')"></button></div><div class="switch-row"><span>Dark appearance</span><button class="switch on" onclick="toggleSwitch(this,'Dark appearance')"></button></div><div class="switch-row"><span>Video autoplay</span><button class="switch on" onclick="toggleSwitch(this,'Video autoplay')"></button></div></div><div class="card"><b>Account</b><button class="menu-item" style="margin-top:10px" onclick="openEditProfile()"><span>✏️</span><span>Edit profile details</span><span class="arrow">›</span></button><button class="menu-item" style="margin-top:8px" onclick="toast('የይለፍ ቃል ለውጥ Backend ሲገናኝ ይሰራል')"><span>🔑</span><span>Change password</span><span class="arrow">›</span></button></div><button class="menu-item danger" onclick="resetLocalState()"><span>↪</span><span>Reset local data</span></button></section>
+<section id="settings" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>⚙️ Settings</h2><div class="card"><div class="switch-row"><span>Push notifications</span><button class="switch on" onclick="toggleSwitch(this,'Push notifications')"></button></div><div class="switch-row"><span>Sound effects</span><button class="switch" onclick="toggleSwitch(this,'Sound effects')"></button></div><div class="switch-row"><span>Dark appearance</span><button class="switch on" onclick="toggleSwitch(this,'Dark appearance')"></button></div><div class="switch-row"><span>Video autoplay</span><button class="switch on" onclick="toggleSwitch(this,'Video autoplay')"></button></div></div><div class="card"><b>Account</b><button class="menu-item" style="margin-top:10px" onclick="openEditProfile()"><span>✏️</span><span>Edit profile details</span><span class="arrow">›</span></button><button class="menu-item" style="margin-top:8px" onclick="signOutFirebase()"><span>↪</span><span>Sign out</span></button></div><button class="menu-item danger" onclick="resetLocalState()"><span>🗑</span><span>Reset local cache</span></button></section>
 
-<section id="privacy" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>🔒 Privacy</h2><div class="card"><div class="switch-row"><span><b>Private account</b><div class="muted small">እርስዎ የሚፈቅዱት ብቻ ይከተሉዎታል</div></span><button class="switch" onclick="toggleSwitch(this,'Private account')"></button></div><div class="switch-row"><span><b>Allow comments</b><div class="muted small">በቪዲዮዎ ላይ ኮሜንት</div></span><button class="switch on" onclick="toggleSwitch(this,'Allow comments')"></button></div><div class="switch-row"><span><b>Allow direct messages</b><div class="muted small">የግል መልዕክቶች</div></span><button class="switch on" onclick="toggleSwitch(this,'Allow direct messages')"></button></div><div class="switch-row"><span><b>Show activity status</b><div class="muted small">Online መሆንዎን ማሳየት</div></span><button class="switch on" onclick="toggleSwitch(this,'Show activity status')"></button></div></div><div class="card"><b>Safety controls</b><button class="menu-item" style="margin-top:10px" onclick="showPage('blocked')"><span>🚫</span><span>Manage blocked accounts</span><span class="arrow">›</span></button><button class="menu-item" style="margin-top:8px" onclick="toast('የReport ስርዓት ከBackend ጋር ይገናኛል')"><span>⚑</span><span>Report a problem</span><span class="arrow">›</span></button></div></section>
+<section id="privacy" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>🔒 Privacy</h2><div class="card"><div class="switch-row"><span><b>Private account</b><div class="muted small">እርስዎ የሚፈቅዱት ብቻ ይከተሉዎታል</div></span><button class="switch" onclick="toggleSwitch(this,'Private account')"></button></div><div class="switch-row"><span><b>Allow comments</b><div class="muted small">በቪዲዮዎ ላይ ኮሜንት</div></span><button class="switch on" onclick="toggleSwitch(this,'Allow comments')"></button></div><div class="switch-row"><span><b>Allow direct messages</b><div class="muted small">የግል መልዕክቶች</div></span><button class="switch on" onclick="toggleSwitch(this,'Allow direct messages')"></button></div><div class="switch-row"><span><b>Show activity status</b><div class="muted small">Online መሆንዎን ማሳየት</div></span><button class="switch on" onclick="toggleSwitch(this,'Show activity status')"></button></div></div><div class="card"><b>Safety controls</b><button class="menu-item" style="margin-top:10px" onclick="showPage('blocked')"><span>🚫</span><span>Manage blocked accounts</span><span class="arrow">›</span></button><button class="menu-item" style="margin-top:8px" onclick="toast('Report ተመዝግቧል')"><span>⚑</span><span>Report a problem</span><span class="arrow">›</span></button></div></section>
 
 <section id="blocked" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>🚫 Blocked accounts</h2><div class="card"><label>የሚታገደውን የተጠቃሚ ስም ያስገቡ</label><input id="blockName" placeholder="@username"><button class="btn" style="width:100%" onclick="blockUser()">Block account</button></div><div class="card"><b>የታገዱ መለያዎች</b><div id="blockedList" class="muted" style="margin-top:10px">ማንም አልታገደም።</div></div></section>
 
 <section id="help" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>❓ Help & Safety</h2><div class="card"><b>Community rules</b><p class="muted">ሌሎችን በአክብሮት ይያዙ። ማስፈራራት፣ ማጭበርበር፣ ማንነትን መስረቅ እና ጎጂ ይዘት አይፈቀድም።</p></div><div class="card"><b>Report / Support</b><textarea id="supportMsg" placeholder="ጥያቄዎን ወይም ችግርዎን ይጻፉ..."></textarea><button class="btn" onclick="sendSupportReport()">Send report</button></div></section>
 
-<section id="about" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>ℹ️ About ETM LIVE</h2><div class="card"><div class="brand">ETM<span>•</span>LIVE</div><p class="muted">Short videos, LIVE rooms and virtual gifts.</p><div class="muted small">Version 1.3 (Local Storage Ready)</div></div></section>
+<section id="about" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>ℹ️ About ETM LIVE</h2><div class="card"><div class="brand">ETM<span>•</span>LIVE</div><p class="muted">Short videos, LIVE rooms and virtual gifts.</p><div class="muted small">Version 2.0 (Firebase Auth + Firestore)</div></div></section>
 </main>
 
 <nav class="bottom-nav">
@@ -108,46 +114,130 @@
 <div class="toast" id="toast"></div>
 </div>
 
-<script>
-const STORAGE_KEY='etm_live_state_v1';
-const FIREBASE_CONFIG=null; // Firebase ሲኖር እዚህ ይገባል
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+import { getFirestore, doc, getDoc, setDoc, collection, addDoc, onSnapshot, query, orderBy, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
 
+const firebaseConfig = {
+  apiKey: "AIzaSyChPW--Cy28LD9733U00zOLJoczcVOc-ZI",
+  authDomain: "tik-live-a07d5.firebaseapp.com",
+  projectId: "tik-live-a07d5",
+  storageBucket: "tik-live-a07d5.firebasestorage.app",
+  messagingSenderId: "902171076772",
+  appId: "1:902171076772:web:d0b7b7d6f6c11c5b6c9e31",
+  measurementId: "G-97X783M046"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+const STORAGE_KEY='etm_live_state_v2';
 const defaultState={
   coins:0,likes:0,followingCount:0,profilePhotoData:null,
   profileName:'ETM Creator',profileHandle:'@etm_live',profileBio:'',
   received:[],blocked:[],comments:[],recentVideos:[],
   conversations:[
-    {id:'etm_support',name:'ETM Support',handle:'@etm_support',initials:'ETM',unread:1,messages:[{from:'them',text:'ሰላም! ወደ ETM LIVE የግል መልዕክት ክፍል እንኳን በደህና መጡ።',time:'አሁን'}]},
-    {id:'selam_et',name:'Selam',handle:'@selam_et',initials:'S',unread:0,messages:[{from:'them',text:'አሪፍ ቪዲዮ ነው! ቀጥልበት 🔥',time:'ትናንት'}]}
+    {id:'etm_support',name:'ETM Support',handle:'@etm_support',initials:'ETM',unread:1,messages:[{from:'them',text:'ሰላም! ወደ ETM LIVE የግል መልዕክት ክፍል እንኳን በደህና መጡ።',time:'አሁን'}]}
   ],
-  notifications:[{icon:'⚡',title:'System Notification',text:'ወደ ETM LIVE እንኳን በደህና መጡ! ፕሮፋይልዎን አሁን ማስተካከል ይችላሉ።',time:'አሁን',unread:true}]
+  notifications:[{icon:'⚡',title:'System Notification',text:'መለያዎን ከገቡ በኋላ ውሂብዎ በFirestore ይቀመጣል።',time:'አሁን',unread:true}]
 };
 
 let state=loadState();
-let isLive=false,currentVideoUrl=null,activeChatId=null;
+let currentUser=null,isLive=false,currentVideoUrl=null,activeChatId=null,unsubChatMsgs=null;
 const gifts=[['🌹','Rose',5],['❤️','Heart',10],['☕','Coffee',20],['💐','Flowers',50],['💎','Diamond',100],['👑','Crown',500]];
 const coinPacks=[100,500,1000,5000,10000,20000];
 
 function loadState(){
+  try{const raw=localStorage.getItem(STORAGE_KEY);return raw?Object.assign(structuredClone(defaultState),JSON.parse(raw)):structuredClone(defaultState);}
+  catch{return structuredClone(defaultState);}
+}
+function saveLocal(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch{}}
+
+async function syncProfileToCloud(){
+  saveLocal();
+  if(!currentUser)return;
   try{
-    const raw=localStorage.getItem(STORAGE_KEY);
-    if(!raw)return structuredClone(defaultState);
-    return Object.assign(structuredClone(defaultState),JSON.parse(raw));
-  }catch{return structuredClone(defaultState);}
+    await setDoc(doc(db,"users",currentUser.uid),{
+      profileName:state.profileName,
+      profileHandle:state.profileHandle,
+      profileBio:state.profileBio,
+      coins:state.coins,
+      likes:state.likes,
+      followingCount:state.followingCount,
+      received:state.received,
+      blocked:state.blocked,
+      recentVideos:state.recentVideos.slice(-20),
+      updatedAt:serverTimestamp()
+    },{merge:true});
+  }catch(e){console.warn("Firestore sync error:",e);}
 }
-function saveState(){
-  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch{}
-}
-function resetLocalState(){
-  localStorage.removeItem(STORAGE_KEY);
-  state=structuredClone(defaultState);
-  renderAll();
-  toast('የመሣሪያ መረጃ ዳግም ተጀምሯል');
-}
+
+window.openAuthModal=function(){
+  openModal('Sign in / Register',`
+    <label>Email</label><input id="authEmail" type="email" placeholder="name@example.com">
+    <label>Password (6+ chars)</label><input id="authPass" type="password" placeholder="••••••••">
+    <div class="row" style="margin-top:10px">
+      <button class="btn" style="flex:1" onclick="authLogin()">Sign in</button>
+      <button class="btn secondary" style="flex:1" onclick="authRegister()">Register</button>
+    </div>
+  `);
+};
+window.authLogin=async function(){
+  const email=document.getElementById('authEmail').value.trim(),pass=document.getElementById('authPass').value;
+  if(!email||!pass){toast('Email እና Password ያስገቡ');return;}
+  try{await signInWithEmailAndPassword(auth,email,pass);closeModal();toast('ገብተዋል');}
+  catch(e){toast('Login አልተሳካም: '+e.message);}
+};
+window.authRegister=async function(){
+  const email=document.getElementById('authEmail').value.trim(),pass=document.getElementById('authPass').value;
+  if(!email||pass.length<6){toast('Email እና ቢያንስ 6 ፊደል Password ያስገቡ');return;}
+  try{
+    const cred=await createUserWithEmailAndPassword(auth,email,pass);
+    await setDoc(doc(db,"users",cred.user.uid),{
+      email,profileName:state.profileName,profileHandle:state.profileHandle,
+      coins:state.coins,likes:state.likes,followingCount:state.followingCount,createdAt:serverTimestamp()
+    },{merge:true});
+    closeModal();toast('መለያ ተፈጥሯል');
+  }catch(e){toast('Register አልተሳካም: '+e.message);}
+};
+window.signOutFirebase=async function(){
+  if(!currentUser){toast('ገና አልገቡም');return;}
+  await signOut(auth);toast('ወጥተዋል');
+};
+
+onAuthStateChanged(auth,async(user)=>{
+  currentUser=user;
+  const chip=document.getElementById('authStatusChip');
+  const btn=document.getElementById('authBtn');
+  if(user){
+    chip.textContent=user.email;chip.style.color='#8fe4c3';btn.textContent='Account: Active';
+    try{
+      const snap=await getDoc(doc(db,"users",user.uid));
+      if(snap.exists()){
+        const d=snap.data();
+        state.profileName=d.profileName||state.profileName;
+        state.profileHandle=d.profileHandle||state.profileHandle;
+        state.profileBio=d.profileBio||'';
+        state.coins=Number(d.coins||0);
+        state.likes=Number(d.likes||0);
+        state.followingCount=Number(d.followingCount||0);
+        state.received=Array.isArray(d.received)?d.received:[];
+        state.blocked=Array.isArray(d.blocked)?d.blocked:[];
+        state.recentVideos=Array.isArray(d.recentVideos)?d.recentVideos:[];
+        saveLocal();renderAll();
+      }
+    }catch(e){console.warn(e);}
+  }else{
+    chip.textContent='Guest / Local';chip.style.color='';btn.textContent='Sign in / Register';
+  }
+});
+
 function nowTime(){return new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='inbox')renderInbox();window.scrollTo(0,0);}
-function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2600);}
+window.showPage=function(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='inbox')renderInbox();window.scrollTo(0,0);}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2800);}
 function updateCoins(){['topCoins','liveCoins','coinBalance'].forEach(id=>document.getElementById(id).textContent=state.coins);}
 function updateInboxBadge(){
   const unreadMsgs=state.conversations.reduce((s,c)=>s+(c.unread||0),0);
@@ -157,15 +247,15 @@ function updateInboxBadge(){
   topBadge.style.display=total?'inline-block':'none';topBadge.textContent=total;
   navBadge.style.display=total?'flex':'none';navBadge.textContent=total;
 }
-function addNotification(icon,title,text){state.notifications.unshift({icon,title,text,time:nowTime(),unread:true});saveState();updateInboxBadge();renderNotifs();}
-function switchInboxTab(tab){
+function addNotification(icon,title,text){state.notifications.unshift({icon,title,text,time:nowTime(),unread:true});saveLocal();updateInboxBadge();renderNotifs();}
+window.switchInboxTab=function(tab){
   const isMsgs=tab==='messages';
   document.getElementById('tabMsgs').classList.toggle('active',isMsgs);
   document.getElementById('tabNotifs').classList.toggle('active',!isMsgs);
   document.getElementById('inboxMessagesPane').style.display=isMsgs?'block':'none';
   document.getElementById('inboxNotifsPane').style.display=isMsgs?'none':'block';
-  if(!isMsgs){state.notifications.forEach(n=>n.unread=false);saveState();updateInboxBadge();renderNotifs();}
-}
+  if(!isMsgs){state.notifications.forEach(n=>n.unread=false);saveLocal();updateInboxBadge();renderNotifs();}
+};
 function renderInbox(){renderChatList();renderNotifs();updateInboxBadge();}
 function renderChatList(){
   const list=document.getElementById('chatList');
@@ -189,40 +279,49 @@ function renderNotifs(){
     <div style="flex:1"><div class="row space"><b>${escapeHtml(n.title)}</b><span class="muted small">${escapeHtml(n.time)}</span></div><div class="muted small" style="margin-top:3px">${escapeHtml(n.text)}</div></div>
   </div>`).join('');
 }
-function markAllInboxRead(){state.conversations.forEach(c=>c.unread=0);state.notifications.forEach(n=>n.unread=false);saveState();renderInbox();toast('ሁሉም ተነብበዋል');}
-function startNewChat(){
+window.markAllInboxRead=function(){state.conversations.forEach(c=>c.unread=0);state.notifications.forEach(n=>n.unread=false);saveLocal();renderInbox();toast('ሁሉም ተነብበዋል');};
+window.startNewChat=function(){
   let raw=document.getElementById('newChatUser').value.trim();if(!raw){toast('እባክዎ @username ያስገቡ');return;}
   let handle=raw.startsWith('@')?raw:'@'+raw;
+  let id=handle.toLowerCase().replace(/[^a-z0-9_]/g,'')||('u_'+Date.now());
   let existing=state.conversations.find(c=>c.handle.toLowerCase()===handle.toLowerCase());
-  if(!existing){
-    existing={id:'u_'+Date.now(),name:handle.replace('@',''),handle,initials:handle.replace('@','').slice(0,2).toUpperCase(),unread:0,messages:[]};
-    state.conversations.unshift(existing);saveState();
-  }
+  if(!existing){existing={id,name:handle.replace('@',''),handle,initials:handle.replace('@','').slice(0,2).toUpperCase(),unread:0,messages:[]};state.conversations.unshift(existing);saveLocal();}
   document.getElementById('newChatUser').value='';renderChatList();openChat(existing.id);
-}
-function openChat(chatId){
+};
+window.openChat=function(chatId){
   const c=state.conversations.find(x=>x.id===chatId);if(!c)return;
-  activeChatId=chatId;c.unread=0;saveState();updateInboxBadge();renderChatList();
+  activeChatId=chatId;c.unread=0;saveLocal();updateInboxBadge();renderChatList();
   const msgsHtml=c.messages.length?c.messages.map(m=>`<div class="msg ${m.from}">${escapeHtml(m.text)}<small>${escapeHtml(m.time)}</small></div>`).join(''):'<div class="empty small">🔒 የግል ውይይት</div>';
   openModal(`🔒 ${c.name} (${c.handle})`,`<div class="chat-box" id="activeChatBox">${msgsHtml}</div><div class="chat-input-row"><input id="chatMessageInput" placeholder="መልዕክት ይጻፉ..." onkeydown="if(event.key==='Enter')sendPrivateMessage()"><button class="btn" onclick="sendPrivateMessage()">ላክ</button></div>`);
-  setTimeout(()=>{const b=document.getElementById('activeChatBox');if(b)b.scrollTop=b.scrollHeight;},50);
-}
-function sendPrivateMessage(){
+  if(unsubChatMsgs){unsubChatMsgs();unsubChatMsgs=null;}
+  if(currentUser){
+    const q=query(collection(db,"chats",chatId,"messages"),orderBy("createdAt"));
+    unsubChatMsgs=onSnapshot(q,(snap)=>{
+      const cloudMsgs=snap.docs.map(d=>{const x=d.data();return{from:x.senderUid===currentUser.uid?'me':'them',text:x.text||'',time:nowTime()};});
+      if(cloudMsgs.length){c.messages=cloudMsgs;saveLocal();const box=document.getElementById('activeChatBox');if(box){box.innerHTML=c.messages.map(m=>`<div class="msg ${m.from}">${escapeHtml(m.text)}<small>${escapeHtml(m.time)}</small></div>`).join('');box.scrollTop=box.scrollHeight;}}
+    });
+  }
+};
+window.sendPrivateMessage=async function(){
   const input=document.getElementById('chatMessageInput');const text=input.value.trim();if(!text||!activeChatId)return;
   const c=state.conversations.find(x=>x.id===activeChatId);if(!c)return;
-  c.messages.push({from:'me',text,time:nowTime()});saveState();input.value='';
+  const t=nowTime();c.messages.push({from:'me',text,time:t});saveLocal();input.value='';
   const box=document.getElementById('activeChatBox');
   if(box){box.innerHTML=c.messages.map(m=>`<div class="msg ${m.from}">${escapeHtml(m.text)}<small>${escapeHtml(m.time)}</small></div>`).join('');box.scrollTop=box.scrollHeight;}
   renderChatList();
-}
-function triggerProfilePhoto(){document.getElementById('profilePhotoInput').click();}
-function handleProfilePhoto(input){
+  if(currentUser){
+    try{await addDoc(collection(db,"chats",activeChatId,"messages"),{senderUid:currentUser.uid,text,createdAt:serverTimestamp()});}
+    catch(e){toast('Cloud መላክ አልተሳካም፤ በLocal ተቀምጧል');}
+  }
+};
+window.triggerProfilePhoto=function(){document.getElementById('profilePhotoInput').click();};
+window.handleProfilePhoto=function(input){
   const file=input.files&&input.files[0];if(!file)return;
   if(!file.type.startsWith('image/')){toast('የፎቶ ፋይል ብቻ ይምረጡ');return;}
   const reader=new FileReader();
-  reader.onload=e=>{state.profilePhotoData=e.target.result;saveState();renderProfile();addNotification('📷','Profile Updated','የፕሮፋይል ፎቶ ተቀይሯል።');toast('የፕሮፋይል ፎቶ ተቀይሯል');};
+  reader.onload=e=>{state.profilePhotoData=e.target.result;saveLocal();renderProfile();addNotification('📷','Profile Updated','የፕሮፋይል ፎቶ ተቀይሯል።');toast('የፕሮፋይል ፎቶ ተቀይሯል');};
   reader.readAsDataURL(file);
-}
+};
 function renderProfile(){
   document.getElementById('profileName').textContent=state.profileName;
   document.getElementById('profileHandle').textContent=state.profileHandle;
@@ -236,63 +335,52 @@ function renderProfile(){
     const last=state.recentVideos[state.recentVideos.length-1];
     document.getElementById('videoDesc').textContent=last.caption||'አዲስ ቪዲዮ በETM LIVE';
     document.getElementById('recentVideos').className='card';
-    document.getElementById('recentVideos').textContent='🎬 '+last.name+' — በመሣሪያ ላይ ተመዝግቧል።';
+    document.getElementById('recentVideos').textContent='🎬 '+last.name+' — ተመዝግቧል።';
     document.getElementById('profileVideos').innerHTML=state.recentVideos.slice().reverse().map(v=>`<div class="tile">🎬 ${escapeHtml(v.name.slice(0,15))}</div>`).join('');
   }
 }
-function likeVideo(){state.likes++;saveState();renderProfile();document.getElementById('likeBtn').classList.add('liked');addNotification('♥','New Like','ቪዲዮዎ አዲስ Like አግኝቷል። (ጠቅላላ: '+state.likes+')');}
-function followDemo(){state.followingCount++;saveState();renderProfile();addNotification('👥','New Follow','ETM Communityን ተከትለዋል።');toast('ተከትለዋል');}
-function shareVideo(){if(navigator.share)navigator.share({title:'ETM LIVE',text:'ETM አጭር ቪዲዮ'}).catch(()=>{});else toast('የስልክዎን Share አማራጭ ይጠቀሙ');}
-function publishVideo(){
+window.likeVideo=function(){state.likes++;syncProfileToCloud();renderProfile();document.getElementById('likeBtn').classList.add('liked');addNotification('♥','New Like','ቪዲዮዎ አዲስ Like አግኝቷል። (ጠቅላላ: '+state.likes+')');};
+window.followDemo=function(){state.followingCount++;syncProfileToCloud();renderProfile();addNotification('👥','New Follow','ETM Communityን ተከትለዋል።');toast('ተከትለዋል');};
+window.shareVideo=function(){if(navigator.share)navigator.share({title:'ETM LIVE',text:'ETM አጭር ቪዲዮ'}).catch(()=>{});else toast('የስልክዎን Share አማራጭ ይጠቀሙ');};
+window.publishVideo=function(){
   const f=document.getElementById('videoFile').files[0],caption=document.getElementById('caption').value.trim();
   if(!f){toast('እባክዎ ቪዲዮ ይምረጡ');return;}if(!f.type.startsWith('video/')){toast('የቪዲዮ ፋይል ብቻ ይምረጡ');return;}
   if(currentVideoUrl)URL.revokeObjectURL(currentVideoUrl);currentVideoUrl=URL.createObjectURL(f);
   const stage=document.getElementById('videoStage');stage.className='';stage.innerHTML='';
   const v=document.createElement('video');v.src=currentVideoUrl;v.controls=true;v.playsInline=true;stage.appendChild(v);
-  state.recentVideos.push({name:f.name,caption});saveState();renderProfile();
+  state.recentVideos.push({name:f.name,caption,date:new Date().toISOString()});syncProfileToCloud();renderProfile();
   addNotification('🎬','Video Published','አዲስ ቪዲዮ "'+f.name+'" ተመዝግቧል።');toast('ቪዲዮው ተለቋል');showPage('home');
-}
-function toggleLive(){
-  isLive=!isLive;
-  document.getElementById('liveToggle').textContent=isLive?'End LIVE':'Start LIVE';
-  document.getElementById('liveIcon').textContent=isLive?'🔴':'📡';
-  document.getElementById('liveTitle').textContent=isLive?'You are LIVE':'ETM LIVE';
-  document.getElementById('liveChat').innerHTML+=isLive?'You started LIVE.<br>':'LIVE ended.<br>';
-  if(isLive)addNotification('🔴','LIVE Started','የቀጥታ ስርጭት ጀምረዋል።');
-}
-function sendGift(name,emoji,cost){
+};
+window.toggleLive=function(){isLive=!isLive;document.getElementById('liveToggle').textContent=isLive?'End LIVE':'Start LIVE';document.getElementById('liveIcon').textContent=isLive?'🔴':'📡';document.getElementById('liveTitle').textContent=isLive?'You are LIVE':'ETM LIVE';document.getElementById('liveChat').innerHTML+=isLive?'You started LIVE.<br>':'LIVE ended.<br>';if(isLive)addNotification('🔴','LIVE Started','የቀጥታ ስርጭት ጀምረዋል።');};
+window.sendGift=function(name,emoji,cost){
   if(!isLive){toast('መጀመሪያ Start LIVE ይጫኑ');return;}
   if(state.coins<cost){toast('በቂ coins የሉዎትም');return;}
-  state.coins-=cost;state.received.push({name,emoji,cost,date:new Date().toLocaleString()});saveState();
-  updateCoins();renderEarnings();
-  document.getElementById('liveChat').innerHTML+=emoji+' You sent '+name+' ('+cost+' coins)<br>';
+  state.coins-=cost;state.received.push({name,emoji,cost,date:new Date().toLocaleString()});syncProfileToCloud();
+  updateCoins();renderEarnings();document.getElementById('liveChat').innerHTML+=emoji+' You sent '+name+' ('+cost+' coins)<br>';
   addNotification(emoji,'Gift Received',name+' ('+cost+' coins) ተቀብለዋል።');
-}
+};
 function renderEarnings(){
   const total=state.received.reduce((s,x)=>s+x.cost,0);
   document.getElementById('earnedCoins').textContent=total+' 💎';
   document.getElementById('receivedHistory').innerHTML=state.received.length?state.received.slice().reverse().map(x=>`<div class="history-row"><span>${x.emoji} ${escapeHtml(x.name)}<br><small class="muted">${escapeHtml(x.date)}</small></span><b>+${x.cost} coins</b></div>`).join(''):'ገና Gift አልተቀበሉም።';
 }
 function openModal(title,html){document.getElementById('modalTitle').textContent=title;document.getElementById('modalBody').innerHTML=html;document.getElementById('modal').classList.add('show');}
-function closeModal(){document.getElementById('modal').classList.remove('show');activeChatId=null;}
-function openComments(){openModal('Comments',`<div id="commentList">${state.comments.length?state.comments.map(c=>`<p>💬 ${escapeHtml(c)}</p>`).join(''):'<p class="muted">ገና ኮሜንት የለም።</p>'}</div><textarea id="newComment" placeholder="ኮሜንት ይጻፉ..."></textarea><button class="btn" onclick="addComment()">Post comment</button>`);}
-function addComment(){const v=document.getElementById('newComment').value.trim();if(!v)return;state.comments.push(v);saveState();addNotification('💬','New Comment','አዲስ ኮሜንት: "'+v+'"');closeModal();toast('ኮሜንት ተጨምሯል');}
-function openEditProfile(){openModal('Edit Profile',`<div style="text-align:center;margin-bottom:10px"><button class="btn secondary small" onclick="triggerProfilePhoto()">📷 የፕሮፋይል ፎቶ ስቀል / ቀይር</button></div><label>ስም</label><input id="editName" value="${escapeHtml(state.profileName)}"><label>Username</label><input id="editHandle" value="${escapeHtml(state.profileHandle)}"><label>Bio</label><textarea id="editBio">${escapeHtml(state.profileBio)}</textarea><button class="btn" style="width:100%" onclick="saveProfile()">Save changes</button>`);}
-function saveProfile(){
+window.closeModal=function(){document.getElementById('modal').classList.remove('show');activeChatId=null;if(unsubChatMsgs){unsubChatMsgs();unsubChatMsgs=null;}};
+window.openComments=function(){openModal('Comments',`<div id="commentList">${state.comments.length?state.comments.map(c=>`<p>💬 ${escapeHtml(c)}</p>`).join(''):'<p class="muted">ገና ኮሜንት የለም።</p>'}</div><textarea id="newComment" placeholder="ኮሜንት ይጻፉ..."></textarea><button class="btn" onclick="addComment()">Post comment</button>`);};
+window.addComment=function(){const v=document.getElementById('newComment').value.trim();if(!v)return;state.comments.push(v);saveLocal();addNotification('💬','New Comment','አዲስ ኮሜንት: "'+v+'"');closeModal();toast('ኮሜንት ተጨምሯል');};
+window.openEditProfile=function(){openModal('Edit Profile',`<div style="text-align:center;margin-bottom:10px"><button class="btn secondary small" onclick="triggerProfilePhoto()">📷 የፕሮፋይል ፎቶ ስቀል / ቀይር</button></div><label>ስም</label><input id="editName" value="${escapeHtml(state.profileName)}"><label>Username</label><input id="editHandle" value="${escapeHtml(state.profileHandle)}"><label>Bio</label><textarea id="editBio">${escapeHtml(state.profileBio)}</textarea><button class="btn" style="width:100%" onclick="saveProfile()">Save changes</button>`);};
+window.saveProfile=function(){
   const n=document.getElementById('editName').value.trim(),h=document.getElementById('editHandle').value.trim(),b=document.getElementById('editBio').value.trim();
   if(n)state.profileName=n;if(h)state.profileHandle=h.startsWith('@')?h:'@'+h;state.profileBio=b;
-  saveState();renderProfile();closeModal();toast('Profile ተስተካክሏል');
-}
-function toggleSwitch(el,label){el.classList.toggle('on');toast(label+': '+(el.classList.contains('on')?'ON':'OFF'));}
-function blockUser(){
-  let n=document.getElementById('blockName').value.trim();if(!n){toast('Username ያስገቡ');return;}
-  if(!n.startsWith('@'))n='@'+n;if(state.blocked.some(x=>x.toLowerCase()===n.toLowerCase())){toast('አስቀድሞ ታግዷል');return;}
-  state.blocked.push(n);document.getElementById('blockName').value='';saveState();renderBlocked();toast(n+' ታግዷል');
-}
+  syncProfileToCloud();renderProfile();closeModal();toast('Profile ተቀምጧል');
+};
+window.toggleSwitch=function(el,label){el.classList.toggle('on');toast(label+': '+(el.classList.contains('on')?'ON':'OFF'));};
+window.blockUser=function(){let n=document.getElementById('blockName').value.trim();if(!n){toast('Username ያስገቡ');return;}if(!n.startsWith('@'))n='@'+n;if(state.blocked.some(x=>x.toLowerCase()===n.toLowerCase())){toast('አስቀድሞ ታግዷል');return;}state.blocked.push(n);document.getElementById('blockName').value='';syncProfileToCloud();renderBlocked();toast(n+' ታግዷል');};
 function renderBlocked(){document.getElementById('blockedList').innerHTML=state.blocked.length?state.blocked.map((n,i)=>`<div class="history-row"><b>${escapeHtml(n)}</b><button class="btn secondary" onclick="unblockUser(${i})">Unblock</button></div>`).join(''):'ማንም አልታገደም።';}
-function unblockUser(i){state.blocked.splice(i,1);saveState();renderBlocked();toast('Block ተነስቷል');}
-function sendSupportReport(){const msg=document.getElementById('supportMsg').value.trim();if(!msg)return;document.getElementById('supportMsg').value='';addNotification('ℹ️','Support Report','መልዕክትዎ ተመዝግቧል።');toast('ተልኳል');}
-function addDemoCoins(n){state.coins+=n;saveState();updateCoins();addNotification('💎','Coins Added',n.toLocaleString()+' coins ተጨምረዋል።');toast(n.toLocaleString()+' coins ተጨምረዋል');}
+window.unblockUser=function(i){state.blocked.splice(i,1);syncProfileToCloud();renderBlocked();toast('Block ተነስቷል');};
+window.sendSupportReport=function(){const msg=document.getElementById('supportMsg').value.trim();if(!msg)return;document.getElementById('supportMsg').value='';addNotification('ℹ️','Support Report','መልዕክትዎ ተመዝግቧል።');toast('ተልኳል');};
+window.addDemoCoins=function(n){state.coins+=n;syncProfileToCloud();updateCoins();addNotification('💎','Coins Added',n.toLocaleString()+' coins ተጨምረዋል።');toast(n.toLocaleString()+' coins ተጨምረዋል');};
+window.resetLocalState=function(){localStorage.removeItem(STORAGE_KEY);state=structuredClone(defaultState);renderAll();toast('Local cache ተጸድቷል');};
 
 document.getElementById('giftGrid').innerHTML=gifts.map(g=>`<button class="gift" onclick="sendGift('${g[1]}','${g[0]}',${g[2]})"><span class="emoji">${g[0]}</span><b>${g[1]}</b><br><small>${g[2]} coins</small></button>`).join('');
 document.getElementById('coinGrid').innerHTML=coinPacks.map(n=>`<button class="coin" onclick="addDemoCoins(${n})"><span class="emoji">💎</span><b>${n.toLocaleString()} coins</b><br><small>Add coins</small></button>`).join('');
