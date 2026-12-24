@@ -24,9 +24,9 @@
 
 <section id="friends" class="page section"><h2>👥 Friends</h2><div class="searchline"><input id="friendSearch" placeholder="ተጠቃሚ ፈልግ..."><button class="btn" onclick="toast('የተጠቃሚ ፍለጋ Backend ሲገናኝ ይሰራል')">Search</button></div><div class="card row"><div class="avatar">E</div><div style="flex:1"><b>ETM Community</b><div class="muted">አዲስ ፈጣሪዎችን ይከተሉ</div></div><button class="btn" onclick="followDemo()">Follow</button></div><div class="empty">የጓደኞች ዝርዝር ከBackend ጋር ሲገናኝ ይታያል።</div></section>
 
-<section id="upload" class="page section"><h2>＋ ቪዲዮ ልቀቅ</h2><div class="card"><label>ከስልክዎ ቪዲዮ ይምረጡ</label><input id="videoFile" type="file" accept="video/*"><label>መግለጫ / Caption</label><textarea id="caption" placeholder="ስለ ቪዲዮው ጥቂት ይጻፉ..."></textarea><label class="row"><input id="commentsAllowed" type="checkbox" checked style="width:auto"> ኮሜንት እንዲፈቀድ</label><button class="btn" style="width:100%" onclick="publishVideo()">Publish Video</button><p class="notice">ይህ Demo ቪዲዮውን በዚህ መሣሪያ ላይ ብቻ ያሳያል። ለሁሉም ተጠቃሚዎች ለማሳየት Server እና Database ያስፈልጋል።</p></div></section>
+<section id="upload" class="page section"><h2>＋ ቪዲዮ ልቀቅ</h2><div class="card"><label>ከስልክዎ ቪዲዮ ይምረጡ</label><input id="videoFile" type="file" accept="video/*"><label>መግለጫ / Caption</label><textarea id="caption" placeholder="ስለ ቪዲዮው ጥቂት ይጻፉ..."></textarea><label class="row"><input id="commentsAllowed" type="checkbox" checked style="width:auto"> ኮሜንት እንዲፈቀድ</label><button class="btn" style="width:100%" onclick="publishVideo()">Publish Video</button><p class="notice">ቪዲዮዎች በአሁኑ ጊዜ በዚህ መሣሪያ ላይ ብቻ ይታያሉ። ለሁሉም ተጠቃሚዎች እንዲታይ Storage/Backend ያስፈልጋል።</p></div></section>
 
-<section id="live" class="page section"><h2>🔴 LIVE Room</h2><div class="live-screen"><div class="live-content"><div class="big" id="liveIcon">📡</div><h2 id="liveTitle">ETM LIVE</h2><p class="muted">የቀጥታ ስርጭት Demo</p><button class="btn" id="liveToggle" onclick="toggleLive()">Start LIVE</button></div></div><div class="row space" style="margin-top:13px"><b>🎁 ጊፍት ላክ</b><span class="pill">💎 <b id="liveCoins">0</b> coins</span></div><div class="gift-grid" id="giftGrid"></div><div class="live-chat" id="liveChat">ETM LIVE እንኳን በደህና መጡ።<br></div><p class="notice">Gift መላክ በDemo ውስጥ ብቻ ነው። እውነተኛ LIVE ለማድረግ streaming server እና የተጠቃሚ መለያ ያስፈልጋል።</p></section>
+<section id="live" class="page section"><h2>🔴 LIVE Room</h2><div class="live-screen"><div class="live-content"><div class="big" id="liveIcon">📡</div><h2 id="liveTitle">ETM LIVE</h2><p class="muted">የቀጥታ ስርጭት ክፍል</p><button class="btn" id="liveToggle" onclick="toggleLive()">Start LIVE</button></div></div><div class="row space" style="margin-top:13px"><b>🎁 ጊፍት ላክ</b><span class="pill">💎 <b id="liveCoins">0</b> coins</span></div><div class="gift-grid" id="giftGrid"></div><div class="live-chat" id="liveChat">ETM LIVE እንኳን በደህና መጡ።<br></div><p class="notice">እውነተኛ የቀጥታ ስርጭት (ካሜራ/ስትሪም) ለማስጀመር LiveKit/Agora ወይም WebRTC መገናኘት አለበት።</p></section>
 
 <section id="inbox" class="page section">
   <div class="row space">
@@ -37,7 +37,6 @@
     <button class="tab-btn active" id="tabMsgs" onclick="switchInboxTab('messages')">💬 የግል መልዕክቶች</button>
     <button class="tab-btn" id="tabNotifs" onclick="switchInboxTab('notifications')">🔔 ማሳወቂያዎች</button>
   </div>
-
   <div id="inboxMessagesPane">
     <div class="card">
       <label class="small muted">አዲስ የሚስጢር መልዕክት (New Private Chat)</label>
@@ -48,10 +47,7 @@
     </div>
     <div id="chatList"></div>
   </div>
-
-  <div id="inboxNotifsPane" style="display:none">
-    <div id="notifList"></div>
-  </div>
+  <div id="inboxNotifsPane" style="display:none"><div id="notifList"></div></div>
 </section>
 
 <section id="profile" class="page">
@@ -85,19 +81,19 @@
 <button class="menu-item" onclick="showPage('about')"><span>ℹ️</span><span>About ETM LIVE</span><span class="arrow">›</span></button>
 </div></section>
 
-<section id="earnings" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>💰 Gifts & Earnings</h2><div class="card"><div class="muted">የተቀበሉት የGift ነጥቦች (Demo)</div><div style="font-size:36px;font-weight:900;margin:8px 0" id="earnedCoins">0 💎</div><div class="notice">እዚህ የሚታየው የDemo ነጥብ ነው። እውነተኛ የገንዘብ ገቢ ወይም የመውጣት መብት አይደለም።</div></div><div class="card"><b>የተቀበሉት Gifts ታሪክ</b><div id="receivedHistory" class="muted" style="margin-top:10px">ገና Gift አልተቀበሉም።</div></div><button class="btn secondary" style="width:100%" onclick="toast('የእውነተኛ ክፍያ/ወጪ ስርዓት በዚህ Demo አልተካተተም')">Payout information</button></section>
+<section id="earnings" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>💰 Gifts & Earnings</h2><div class="card"><div class="muted">የተቀበሉት የGift ነጥቦች</div><div style="font-size:36px;font-weight:900;margin:8px 0" id="earnedCoins">0 💎</div><div class="notice">እውነተኛ የገንዘብ መውጣት/ክፍያ ከBackend ጋር ሲገናኝ ይሰራል።</div></div><div class="card"><b>የተቀበሉት Gifts ታሪክ</b><div id="receivedHistory" class="muted" style="margin-top:10px">ገና Gift አልተቀበሉም።</div></div><button class="btn secondary" style="width:100%" onclick="toast('የPayout ስርዓት ከBackend ጋር ሲገናኝ ይሰራል')">Payout information</button></section>
 
-<section id="coins" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>💎 Coin Center</h2><div class="card" style="text-align:center"><div class="muted">የእኔ Demo Coins</div><div id="coinBalance" style="font-size:38px;font-weight:900;margin:8px">0</div><div class="notice">እነዚህ የሙከራ ኮይኖች ናቸው፤ እውነተኛ ግዢ አይደለም።</div></div><b>የCoin ጥቅሎች</b><div class="coin-grid" id="coinGrid"></div><div class="notice-box"><b>የዋጋ መረጃ</b><br>10,000 coins ስንት ብር እንደሚሆን በዚህ ጊዜ የተረጋገጠ የETM LIVE ዋጋ የለም። ዋጋው በአስተዳዳሪ ከተወሰነ በኋላ እዚህ ይታያል። ከላይ ያሉት ጥቅሎች ለሙከራ ብቻ ናቸው።</div></section>
+<section id="coins" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>💎 Coin Center</h2><div class="card" style="text-align:center"><div class="muted">የእኔ Coins</div><div id="coinBalance" style="font-size:38px;font-weight:900;margin:8px">0</div><div class="notice">እውነተኛ ግዢ ከክፍያ መግቢያ (Payment Gateway) ጋር ሲገናኝ ይሰራል።</div></div><b>የCoin ጥቅሎች</b><div class="coin-grid" id="coinGrid"></div><div class="notice-box"><b>የዋጋ መረጃ</b><br>10,000 coins ስንት ብር እንደሚሆን በዚህ ጊዜ የተረጋገጠ የETM LIVE ዋጋ የለም።</div></section>
 
-<section id="settings" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>⚙️ Settings</h2><div class="card"><div class="switch-row"><span>Push notifications</span><button class="switch on" onclick="toggleSwitch(this,'Push notifications')"></button></div><div class="switch-row"><span>Sound effects</span><button class="switch" onclick="toggleSwitch(this,'Sound effects')"></button></div><div class="switch-row"><span>Dark appearance</span><button class="switch on" onclick="toggleSwitch(this,'Dark appearance')"></button></div><div class="switch-row"><span>Video autoplay</span><button class="switch on" onclick="toggleSwitch(this,'Video autoplay')"></button></div></div><div class="card"><b>Account</b><button class="menu-item" style="margin-top:10px" onclick="openEditProfile()"><span>✏️</span><span>Edit profile details</span><span class="arrow">›</span></button><button class="menu-item" style="margin-top:8px" onclick="toast('የይለፍ ቃል ለውጥ Backend ሲገናኝ ይሰራል')"><span>🔑</span><span>Change password</span><span class="arrow">›</span></button></div><button class="menu-item danger" onclick="toast('Demo መለያ ነው፤ የLog out ስርዓት አልተገናኘም')"><span>↪</span><span>Log out</span></button></section>
+<section id="settings" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>⚙️ Settings</h2><div class="card"><div class="switch-row"><span>Push notifications</span><button class="switch on" onclick="toggleSwitch(this,'Push notifications')"></button></div><div class="switch-row"><span>Sound effects</span><button class="switch" onclick="toggleSwitch(this,'Sound effects')"></button></div><div class="switch-row"><span>Dark appearance</span><button class="switch on" onclick="toggleSwitch(this,'Dark appearance')"></button></div><div class="switch-row"><span>Video autoplay</span><button class="switch on" onclick="toggleSwitch(this,'Video autoplay')"></button></div></div><div class="card"><b>Account</b><button class="menu-item" style="margin-top:10px" onclick="openEditProfile()"><span>✏️</span><span>Edit profile details</span><span class="arrow">›</span></button><button class="menu-item" style="margin-top:8px" onclick="toast('የይለፍ ቃል ለውጥ Backend ሲገናኝ ይሰራል')"><span>🔑</span><span>Change password</span><span class="arrow">›</span></button></div><button class="menu-item danger" onclick="resetLocalState()"><span>↪</span><span>Reset local data</span></button></section>
 
 <section id="privacy" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>🔒 Privacy</h2><div class="card"><div class="switch-row"><span><b>Private account</b><div class="muted small">እርስዎ የሚፈቅዱት ብቻ ይከተሉዎታል</div></span><button class="switch" onclick="toggleSwitch(this,'Private account')"></button></div><div class="switch-row"><span><b>Allow comments</b><div class="muted small">በቪዲዮዎ ላይ ኮሜንት</div></span><button class="switch on" onclick="toggleSwitch(this,'Allow comments')"></button></div><div class="switch-row"><span><b>Allow direct messages</b><div class="muted small">የግል መልዕክቶች</div></span><button class="switch on" onclick="toggleSwitch(this,'Allow direct messages')"></button></div><div class="switch-row"><span><b>Show activity status</b><div class="muted small">Online መሆንዎን ማሳየት</div></span><button class="switch on" onclick="toggleSwitch(this,'Show activity status')"></button></div></div><div class="card"><b>Safety controls</b><button class="menu-item" style="margin-top:10px" onclick="showPage('blocked')"><span>🚫</span><span>Manage blocked accounts</span><span class="arrow">›</span></button><button class="menu-item" style="margin-top:8px" onclick="toast('የReport ስርዓት ከBackend ጋር ይገናኛል')"><span>⚑</span><span>Report a problem</span><span class="arrow">›</span></button></div></section>
 
-<section id="blocked" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>🚫 Blocked accounts</h2><div class="card"><label>የሚታገደውን የተጠቃሚ ስም ያስገቡ</label><input id="blockName" placeholder="@username"><button class="btn" style="width:100%" onclick="blockUser()">Block account</button></div><div class="card"><b>የታገዱ መለያዎች</b><div id="blockedList" class="muted" style="margin-top:10px">ማንም አልታገደም።</div></div><p class="notice">የBlock ዝርዝሩ በዚህ መሣሪያ ላይ በDemo ብቻ ይቀመጣል።</p></section>
+<section id="blocked" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>🚫 Blocked accounts</h2><div class="card"><label>የሚታገደውን የተጠቃሚ ስም ያስገቡ</label><input id="blockName" placeholder="@username"><button class="btn" style="width:100%" onclick="blockUser()">Block account</button></div><div class="card"><b>የታገዱ መለያዎች</b><div id="blockedList" class="muted" style="margin-top:10px">ማንም አልታገደም።</div></div></section>
 
 <section id="help" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>❓ Help & Safety</h2><div class="card"><b>Community rules</b><p class="muted">ሌሎችን በአክብሮት ይያዙ። ማስፈራራት፣ ማጭበርበር፣ ማንነትን መስረቅ እና ጎጂ ይዘት አይፈቀድም።</p></div><div class="card"><b>Report / Support</b><textarea id="supportMsg" placeholder="ጥያቄዎን ወይም ችግርዎን ይጻፉ..."></textarea><button class="btn" onclick="sendSupportReport()">Send report</button></div></section>
 
-<section id="about" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>ℹ️ About ETM LIVE</h2><div class="card"><div class="brand">ETM<span>•</span>LIVE</div><p class="muted">Short videos, LIVE rooms and virtual gifts.</p><p class="notice">የETM LIVE ይህ ስሪት የፊት ገጽ (Frontend) ማሳያ ነው። መለያዎች፣ ቪዲዮ ማስቀመጫ፣ የቀጥታ ስርጭት፣ እውነተኛ የጊፍት ሂሳብ፣ ክፍያ እና መልዕክት ለመስራት Backend ያስፈልጋል።</p><div class="muted small">Version 1.2 Demo</div></div></section>
+<section id="about" class="page section"><button class="back" onclick="showPage('menu')">‹ Account Menu</button><h2>ℹ️ About ETM LIVE</h2><div class="card"><div class="brand">ETM<span>•</span>LIVE</div><p class="muted">Short videos, LIVE rooms and virtual gifts.</p><div class="muted small">Version 1.3 (Local Storage Ready)</div></div></section>
 </main>
 
 <nav class="bottom-nav">
@@ -113,111 +109,67 @@
 </div>
 
 <script>
-let coins=0,likes=0,followingCount=0,isLive=false,currentVideoUrl=null,profilePhotoData=null;
-let received=[],blocked=[],comments=[];
+const STORAGE_KEY='etm_live_state_v1';
+const FIREBASE_CONFIG=null; // Firebase ሲኖር እዚህ ይገባል
+
+const defaultState={
+  coins:0,likes:0,followingCount:0,profilePhotoData:null,
+  profileName:'ETM Creator',profileHandle:'@etm_live',profileBio:'',
+  received:[],blocked:[],comments:[],recentVideos:[],
+  conversations:[
+    {id:'etm_support',name:'ETM Support',handle:'@etm_support',initials:'ETM',unread:1,messages:[{from:'them',text:'ሰላም! ወደ ETM LIVE የግል መልዕክት ክፍል እንኳን በደህና መጡ።',time:'አሁን'}]},
+    {id:'selam_et',name:'Selam',handle:'@selam_et',initials:'S',unread:0,messages:[{from:'them',text:'አሪፍ ቪዲዮ ነው! ቀጥልበት 🔥',time:'ትናንት'}]}
+  ],
+  notifications:[{icon:'⚡',title:'System Notification',text:'ወደ ETM LIVE እንኳን በደህና መጡ! ፕሮፋይልዎን አሁን ማስተካከል ይችላሉ።',time:'አሁን',unread:true}]
+};
+
+let state=loadState();
+let isLive=false,currentVideoUrl=null,activeChatId=null;
 const gifts=[['🌹','Rose',5],['❤️','Heart',10],['☕','Coffee',20],['💐','Flowers',50],['💎','Diamond',100],['👑','Crown',500]];
 const coinPacks=[100,500,1000,5000,10000,20000];
 
-// Inbox state (Private Chats + System Notifications)
-let conversations=[
-  {
-    id:'etm_support',
-    name:'ETM Support',
-    handle:'@etm_support',
-    initials:'ETM',
-    unread:1,
-    messages:[
-      {from:'them',text:'ሰላም! ወደ ETM LIVE የግል መልዕክት ክፍል እንኳን በደህና መጡ። ጥያቄ ካለዎት እዚህ ይጻፉልን።',time:'አሁን'}
-    ]
-  },
-  {
-    id:'selam_et',
-    name:'Selam',
-    handle:'@selam_et',
-    initials:'S',
-    unread:0,
-    messages:[
-      {from:'them',text:'አሪፍ ቪዲዮ ነው! ቀጥልበት 🔥',time:'ትናንት'}
-    ]
-  }
-];
-
-let notifications=[
-  {icon:'⚡',title:'System Notification',text:'ወደ ETM LIVE እንኳን በደህና መጡ! ፕሮፋይልዎን አሁን ማስተካከል ይችላሉ።',time:'አሁን',unread:true}
-];
-
-function nowTime(){
-  return new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+function loadState(){
+  try{
+    const raw=localStorage.getItem(STORAGE_KEY);
+    if(!raw)return structuredClone(defaultState);
+    return Object.assign(structuredClone(defaultState),JSON.parse(raw));
+  }catch{return structuredClone(defaultState);}
 }
-
-function showPage(id){
-  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
-  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
-  if(id==='inbox'){ renderInbox(); }
-  window.scrollTo(0,0);
+function saveState(){
+  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch{}
 }
-
-function toast(msg){
-  let t=document.getElementById('toast');
-  t.textContent=msg;
-  t.style.display='block';
-  clearTimeout(window.toastTimer);
-  window.toastTimer=setTimeout(()=>t.style.display='none',2600);
+function resetLocalState(){
+  localStorage.removeItem(STORAGE_KEY);
+  state=structuredClone(defaultState);
+  renderAll();
+  toast('የመሣሪያ መረጃ ዳግም ተጀምሯል');
 }
-
-function updateCoins(){
-  ['topCoins','liveCoins','coinBalance'].forEach(id=>document.getElementById(id).textContent=coins);
-}
-
+function nowTime(){return new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='inbox')renderInbox();window.scrollTo(0,0);}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2600);}
+function updateCoins(){['topCoins','liveCoins','coinBalance'].forEach(id=>document.getElementById(id).textContent=state.coins);}
 function updateInboxBadge(){
-  const unreadMsgs=conversations.reduce((s,c)=>s+(c.unread||0),0);
-  const unreadNotifs=notifications.filter(n=>n.unread).length;
+  const unreadMsgs=state.conversations.reduce((s,c)=>s+(c.unread||0),0);
+  const unreadNotifs=state.notifications.filter(n=>n.unread).length;
   const total=unreadMsgs+unreadNotifs;
-  const topBadge=document.getElementById('topInboxBadge');
-  const navBadge=document.getElementById('navInboxBadge');
-  if(total>0){
-    topBadge.style.display='inline-block';
-    topBadge.textContent=total;
-    navBadge.style.display='flex';
-    navBadge.textContent=total;
-  } else {
-    topBadge.style.display='none';
-    navBadge.style.display='none';
-  }
+  const topBadge=document.getElementById('topInboxBadge'),navBadge=document.getElementById('navInboxBadge');
+  topBadge.style.display=total?'inline-block':'none';topBadge.textContent=total;
+  navBadge.style.display=total?'flex':'none';navBadge.textContent=total;
 }
-
-function addNotification(icon,title,text){
-  notifications.unshift({icon,title,text,time:nowTime(),unread:true});
-  updateInboxBadge();
-  renderNotifs();
-}
-
+function addNotification(icon,title,text){state.notifications.unshift({icon,title,text,time:nowTime(),unread:true});saveState();updateInboxBadge();renderNotifs();}
 function switchInboxTab(tab){
   const isMsgs=tab==='messages';
   document.getElementById('tabMsgs').classList.toggle('active',isMsgs);
   document.getElementById('tabNotifs').classList.toggle('active',!isMsgs);
   document.getElementById('inboxMessagesPane').style.display=isMsgs?'block':'none';
   document.getElementById('inboxNotifsPane').style.display=isMsgs?'none':'block';
-  if(!isMsgs){
-    notifications.forEach(n=>n.unread=false);
-    updateInboxBadge();
-    renderNotifs();
-  }
+  if(!isMsgs){state.notifications.forEach(n=>n.unread=false);saveState();updateInboxBadge();renderNotifs();}
 }
-
-function renderInbox(){
-  renderChatList();
-  renderNotifs();
-  updateInboxBadge();
-}
-
+function renderInbox(){renderChatList();renderNotifs();updateInboxBadge();}
 function renderChatList(){
   const list=document.getElementById('chatList');
-  if(!conversations.length){
-    list.innerHTML='<div class="card empty">ገና የግል መልዕክት የለም።</div>';
-    return;
-  }
-  list.innerHTML=conversations.map(c=>{
+  list.innerHTML=state.conversations.map(c=>{
     const last=c.messages[c.messages.length-1];
     const preview=last?(last.from==='me'?'እርስዎ: ':'')+last.text:'ውይይት ይጀምሩ...';
     return `<div class="card row chat-item" onclick="openChat('${escapeHtml(c.id)}')">
@@ -230,276 +182,123 @@ function renderChatList(){
     </div>`;
   }).join('');
 }
-
 function renderNotifs(){
   const el=document.getElementById('notifList');
-  if(!notifications.length){
-    el.innerHTML='<div class="card empty">ገና ማሳወቂያ የለም።</div>';
-    return;
-  }
-  el.innerHTML=notifications.map(n=>`<div class="card row" style="${n.unread?'border-color:var(--pink)':''}">
+  el.innerHTML=state.notifications.map(n=>`<div class="card row" style="${n.unread?'border-color:var(--pink)':''}">
     <div class="avatar">${escapeHtml(n.icon)}</div>
-    <div style="flex:1">
-      <div class="row space"><b>${escapeHtml(n.title)}</b><span class="muted small">${escapeHtml(n.time)}</span></div>
-      <div class="muted small" style="margin-top:3px">${escapeHtml(n.text)}</div>
-    </div>
+    <div style="flex:1"><div class="row space"><b>${escapeHtml(n.title)}</b><span class="muted small">${escapeHtml(n.time)}</span></div><div class="muted small" style="margin-top:3px">${escapeHtml(n.text)}</div></div>
   </div>`).join('');
 }
-
-function markAllInboxRead(){
-  conversations.forEach(c=>c.unread=0);
-  notifications.forEach(n=>n.unread=false);
-  renderInbox();
-  toast('ሁሉም መልዕክቶች እና ማሳወቂያዎች ተነብበዋል');
-}
-
+function markAllInboxRead(){state.conversations.forEach(c=>c.unread=0);state.notifications.forEach(n=>n.unread=false);saveState();renderInbox();toast('ሁሉም ተነብበዋል');}
 function startNewChat(){
-  let raw=document.getElementById('newChatUser').value.trim();
-  if(!raw){toast('እባክዎ @username ያስገቡ');return;}
+  let raw=document.getElementById('newChatUser').value.trim();if(!raw){toast('እባክዎ @username ያስገቡ');return;}
   let handle=raw.startsWith('@')?raw:'@'+raw;
-  let id=handle.toLowerCase().replace(/[^a-z0-9_]/g,'');
-  let existing=conversations.find(c=>c.handle.toLowerCase()===handle.toLowerCase());
+  let existing=state.conversations.find(c=>c.handle.toLowerCase()===handle.toLowerCase());
   if(!existing){
-    existing={id:id||'user_'+Date.now(),name:handle.replace('@',''),handle,initials:handle.replace('@','').slice(0,2).toUpperCase(),unread:0,messages:[]};
-    conversations.unshift(existing);
+    existing={id:'u_'+Date.now(),name:handle.replace('@',''),handle,initials:handle.replace('@','').slice(0,2).toUpperCase(),unread:0,messages:[]};
+    state.conversations.unshift(existing);saveState();
   }
-  document.getElementById('newChatUser').value='';
-  renderChatList();
-  openChat(existing.id);
+  document.getElementById('newChatUser').value='';renderChatList();openChat(existing.id);
 }
-
-let activeChatId=null;
 function openChat(chatId){
-  const c=conversations.find(x=>x.id===chatId);
-  if(!c)return;
-  activeChatId=chatId;
-  c.unread=0;
-  updateInboxBadge();
-  renderChatList();
-  const msgsHtml=c.messages.length?c.messages.map(m=>`<div class="msg ${m.from}">${escapeHtml(m.text)}<small>${escapeHtml(m.time)}</small></div>`).join(''):'<div class="empty small">🔒 የግል ውይይት — የመጀመሪያውን መልዕክት ይጻፉ።</div>';
-  openModal(`🔒 ${c.name} (${c.handle})`,`
-    <div class="chat-box" id="activeChatBox">${msgsHtml}</div>
-    <div class="chat-input-row">
-      <input id="chatMessageInput" placeholder="መልዕክት ይጻፉ..." onkeydown="if(event.key==='Enter')sendPrivateMessage()">
-      <button class="btn" onclick="sendPrivateMessage()">ላክ</button>
-    </div>
-    <p class="notice small" style="margin:8px 0 0">መልዕክቶች በዚህ Demo ላይ ብቻ ይቀመጣሉ። ለእውነተኛ መልዕክት መላላኪያ Backend ያስፈልጋል።</p>
-  `);
-  setTimeout(()=>{const box=document.getElementById('activeChatBox');if(box)box.scrollTop=box.scrollHeight;},50);
+  const c=state.conversations.find(x=>x.id===chatId);if(!c)return;
+  activeChatId=chatId;c.unread=0;saveState();updateInboxBadge();renderChatList();
+  const msgsHtml=c.messages.length?c.messages.map(m=>`<div class="msg ${m.from}">${escapeHtml(m.text)}<small>${escapeHtml(m.time)}</small></div>`).join(''):'<div class="empty small">🔒 የግል ውይይት</div>';
+  openModal(`🔒 ${c.name} (${c.handle})`,`<div class="chat-box" id="activeChatBox">${msgsHtml}</div><div class="chat-input-row"><input id="chatMessageInput" placeholder="መልዕክት ይጻፉ..." onkeydown="if(event.key==='Enter')sendPrivateMessage()"><button class="btn" onclick="sendPrivateMessage()">ላክ</button></div>`);
+  setTimeout(()=>{const b=document.getElementById('activeChatBox');if(b)b.scrollTop=b.scrollHeight;},50);
 }
-
 function sendPrivateMessage(){
-  const input=document.getElementById('chatMessageInput');
-  const text=input.value.trim();
-  if(!text||!activeChatId)return;
-  const c=conversations.find(x=>x.id===activeChatId);
-  if(!c)return;
-  const t=nowTime();
-  c.messages.push({from:'me',text,time:t});
-  input.value='';
+  const input=document.getElementById('chatMessageInput');const text=input.value.trim();if(!text||!activeChatId)return;
+  const c=state.conversations.find(x=>x.id===activeChatId);if(!c)return;
+  c.messages.push({from:'me',text,time:nowTime()});saveState();input.value='';
   const box=document.getElementById('activeChatBox');
-  if(box){
-    box.innerHTML=c.messages.map(m=>`<div class="msg ${m.from}">${escapeHtml(m.text)}<small>${escapeHtml(m.time)}</small></div>`).join('');
-    box.scrollTop=box.scrollHeight;
-  }
+  if(box){box.innerHTML=c.messages.map(m=>`<div class="msg ${m.from}">${escapeHtml(m.text)}<small>${escapeHtml(m.time)}</small></div>`).join('');box.scrollTop=box.scrollHeight;}
   renderChatList();
 }
-
-function triggerProfilePhoto(){
-  document.getElementById('profilePhotoInput').click();
-}
-
+function triggerProfilePhoto(){document.getElementById('profilePhotoInput').click();}
 function handleProfilePhoto(input){
-  const file=input.files && input.files[0];
-  if(!file)return;
-  if(!file.type.startsWith('image/')){toast('እባክዎ የፎቶ ፋይል ብቻ ይምረጡ');return;}
+  const file=input.files&&input.files[0];if(!file)return;
+  if(!file.type.startsWith('image/')){toast('የፎቶ ፋይል ብቻ ይምረጡ');return;}
   const reader=new FileReader();
-  reader.onload=function(e){
-    profilePhotoData=e.target.result;
-    renderProfileAvatar();
-    addNotification('📷','Profile Updated','የፕሮፋይል ፎቶዎ በተሳካ ሁኔታ ተቀይሯል።');
-    toast('የፕሮፋይል ፎቶ ተቀይሯል');
-  };
+  reader.onload=e=>{state.profilePhotoData=e.target.result;saveState();renderProfile();addNotification('📷','Profile Updated','የፕሮፋይል ፎቶ ተቀይሯል።');toast('የፕሮፋይል ፎቶ ተቀይሯል');};
   reader.readAsDataURL(file);
 }
-
-function renderProfileAvatar(){
+function renderProfile(){
+  document.getElementById('profileName').textContent=state.profileName;
+  document.getElementById('profileHandle').textContent=state.profileHandle;
+  document.getElementById('profileBio').textContent=state.profileBio;
+  document.getElementById('following').textContent=state.followingCount;
+  document.getElementById('profileLikes').textContent=state.likes;
+  document.getElementById('likeCount').textContent=state.likes;
   const av=document.getElementById('profileAvatar');
-  if(profilePhotoData){
-    av.innerHTML=`<img src="${profilePhotoData}" alt="Profile Photo">`;
-  } else {
-    const n=document.getElementById('profileName').textContent.trim();
-    av.textContent=(n||'ETM').slice(0,3).toUpperCase();
+  av.innerHTML=state.profilePhotoData?`<img src="${state.profilePhotoData}" alt="Profile Photo">`:(state.profileName||'ETM').slice(0,3).toUpperCase();
+  if(state.recentVideos.length){
+    const last=state.recentVideos[state.recentVideos.length-1];
+    document.getElementById('videoDesc').textContent=last.caption||'አዲስ ቪዲዮ በETM LIVE';
+    document.getElementById('recentVideos').className='card';
+    document.getElementById('recentVideos').textContent='🎬 '+last.name+' — በመሣሪያ ላይ ተመዝግቧል።';
+    document.getElementById('profileVideos').innerHTML=state.recentVideos.slice().reverse().map(v=>`<div class="tile">🎬 ${escapeHtml(v.name.slice(0,15))}</div>`).join('');
   }
 }
-
-function likeVideo(){
-  likes++;
-  document.getElementById('likeCount').textContent=likes;
-  document.getElementById('profileLikes').textContent=likes;
-  document.getElementById('likeBtn').classList.add('liked');
-  addNotification('♥','New Like','ቪዲዮዎ አዲስ Like አግኝቷል። (ጠቅላላ: '+likes+')');
-}
-
-function followDemo(){
-  followingCount++;
-  document.getElementById('following').textContent=followingCount;
-  addNotification('👥','New Follow','ETM Communityን ተከትለዋል።');
-  toast('Demo: ተከትለዋል');
-}
-
-function shareVideo(){
-  if(navigator.share){navigator.share({title:'ETM LIVE',text:'ETM አጭር ቪዲዮ'}).catch(()=>{});}
-  else toast('Share ለማድረግ የስልክዎን Share አማራጭ ይጠቀሙ');
-}
-
+function likeVideo(){state.likes++;saveState();renderProfile();document.getElementById('likeBtn').classList.add('liked');addNotification('♥','New Like','ቪዲዮዎ አዲስ Like አግኝቷል። (ጠቅላላ: '+state.likes+')');}
+function followDemo(){state.followingCount++;saveState();renderProfile();addNotification('👥','New Follow','ETM Communityን ተከትለዋል።');toast('ተከትለዋል');}
+function shareVideo(){if(navigator.share)navigator.share({title:'ETM LIVE',text:'ETM አጭር ቪዲዮ'}).catch(()=>{});else toast('የስልክዎን Share አማራጭ ይጠቀሙ');}
 function publishVideo(){
   const f=document.getElementById('videoFile').files[0],caption=document.getElementById('caption').value.trim();
-  if(!f){toast('እባክዎ ቪዲዮ ይምረጡ');return;}
-  if(!f.type.startsWith('video/')){toast('የቪዲዮ ፋይል ብቻ ይምረጡ');return;}
-  if(currentVideoUrl)URL.revokeObjectURL(currentVideoUrl);
-  currentVideoUrl=URL.createObjectURL(f);
-  let stage=document.getElementById('videoStage');
-  stage.className='';stage.innerHTML='';
-  let v=document.createElement('video');
-  v.src=currentVideoUrl;v.controls=true;v.playsInline=true;stage.appendChild(v);
-  document.getElementById('videoDesc').textContent=caption||'አዲስ ቪዲዮ በETM LIVE';
-  document.getElementById('recentVideos').className='card';
-  document.getElementById('recentVideos').textContent='🎬 '+f.name+' — በDemo ላይ ታይቷል።';
-  document.getElementById('profileVideos').innerHTML='<div class="tile">🎬 '+escapeHtml(f.name.slice(0,15))+'</div>';
-  addNotification('🎬','Video Published','አዲስ ቪዲዮ "'+f.name+'" በተሳካ ሁኔታ ተለቋል።');
-  toast('ቪዲዮው በDemo ላይ ታይቷል');
-  showPage('home');
+  if(!f){toast('እባክዎ ቪዲዮ ይምረጡ');return;}if(!f.type.startsWith('video/')){toast('የቪዲዮ ፋይል ብቻ ይምረጡ');return;}
+  if(currentVideoUrl)URL.revokeObjectURL(currentVideoUrl);currentVideoUrl=URL.createObjectURL(f);
+  const stage=document.getElementById('videoStage');stage.className='';stage.innerHTML='';
+  const v=document.createElement('video');v.src=currentVideoUrl;v.controls=true;v.playsInline=true;stage.appendChild(v);
+  state.recentVideos.push({name:f.name,caption});saveState();renderProfile();
+  addNotification('🎬','Video Published','አዲስ ቪዲዮ "'+f.name+'" ተመዝግቧል።');toast('ቪዲዮው ተለቋል');showPage('home');
 }
-
 function toggleLive(){
   isLive=!isLive;
   document.getElementById('liveToggle').textContent=isLive?'End LIVE':'Start LIVE';
   document.getElementById('liveIcon').textContent=isLive?'🔴':'📡';
   document.getElementById('liveTitle').textContent=isLive?'You are LIVE':'ETM LIVE';
-  document.getElementById('liveChat').innerHTML+=isLive?'You started a demo LIVE.<br>':'Demo LIVE ended.<br>';
-  if(isLive)addNotification('🔴','LIVE Started','የቀጥታ ስርጭት (Demo LIVE) ጀምረዋል።');
-  toast(isLive?'Demo LIVE ተጀምሯል':'Demo LIVE ተጠናቋል');
+  document.getElementById('liveChat').innerHTML+=isLive?'You started LIVE.<br>':'LIVE ended.<br>';
+  if(isLive)addNotification('🔴','LIVE Started','የቀጥታ ስርጭት ጀምረዋል።');
 }
-
 function sendGift(name,emoji,cost){
   if(!isLive){toast('መጀመሪያ Start LIVE ይጫኑ');return;}
-  if(coins<cost){toast('በቂ Demo coins የሉዎትም፤ Coin Center ይጎብኙ');return;}
-  coins-=cost;updateCoins();
-  received.push({name,emoji,cost,date:new Date().toLocaleString()});
+  if(state.coins<cost){toast('በቂ coins የሉዎትም');return;}
+  state.coins-=cost;state.received.push({name,emoji,cost,date:new Date().toLocaleString()});saveState();
+  updateCoins();renderEarnings();
   document.getElementById('liveChat').innerHTML+=emoji+' You sent '+name+' ('+cost+' coins)<br>';
-  document.getElementById('liveChat').scrollTop=9999;
-  renderEarnings();
   addNotification(emoji,'Gift Received',name+' ('+cost+' coins) ተቀብለዋል።');
-  toast(name+' በDemo ተልኳል');
 }
-
 function renderEarnings(){
-  let total=received.reduce((s,x)=>s+x.cost,0);
+  const total=state.received.reduce((s,x)=>s+x.cost,0);
   document.getElementById('earnedCoins').textContent=total+' 💎';
-  document.getElementById('receivedHistory').innerHTML=received.length?received.slice().reverse().map(x=>`<div class="history-row"><span>${x.emoji} ${escapeHtml(x.name)}<br><small class="muted">${escapeHtml(x.date)}</small></span><b>+${x.cost} coins</b></div>`).join(''):'ገና Gift አልተቀበሉም።';
+  document.getElementById('receivedHistory').innerHTML=state.received.length?state.received.slice().reverse().map(x=>`<div class="history-row"><span>${x.emoji} ${escapeHtml(x.name)}<br><small class="muted">${escapeHtml(x.date)}</small></span><b>+${x.cost} coins</b></div>`).join(''):'ገና Gift አልተቀበሉም።';
 }
-
-function escapeHtml(s){
-  return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-}
-
-function openModal(title,html){
-  document.getElementById('modalTitle').textContent=title;
-  document.getElementById('modalBody').innerHTML=html;
-  document.getElementById('modal').classList.add('show');
-}
-
-function closeModal(){
-  document.getElementById('modal').classList.remove('show');
-  activeChatId=null;
-}
-
-function openComments(){
-  openModal('Comments',`<div id="commentList">${comments.length?comments.map(c=>`<p>💬 ${escapeHtml(c)}</p>`).join(''):'<p class="muted">ገና ኮሜንት የለም።</p>'}</div><textarea id="newComment" placeholder="ኮሜንት ይጻፉ..."></textarea><button class="btn" onclick="addComment()">Post comment</button>`);
-}
-
-function addComment(){
-  let v=document.getElementById('newComment').value.trim();
-  if(!v)return;
-  comments.push(v);
-  addNotification('💬','New Comment','በቪዲዮዎ ላይ አዲስ ኮሜንት ተጽፏል: "'+v+'"');
-  closeModal();
-  toast('ኮሜንት በDemo ተጨምሯል');
-}
-
-function openEditProfile(){
-  openModal('Edit Profile',`
-    <div style="text-align:center;margin-bottom:10px">
-      <button class="btn secondary small" onclick="triggerProfilePhoto()">📷 የፕሮፋይል ፎቶ ስቀል / ቀይር</button>
-    </div>
-    <label>ስም</label><input id="editName" value="${escapeHtml(document.getElementById('profileName').textContent)}">
-    <label>Username</label><input id="editHandle" value="${escapeHtml(document.getElementById('profileHandle').textContent)}">
-    <label>Bio</label><textarea id="editBio" placeholder="ስለ እርስዎ...">${escapeHtml(document.getElementById('profileBio').textContent)}</textarea>
-    <button class="btn" style="width:100%" onclick="saveProfile()">Save changes</button>
-  `);
-}
-
+function openModal(title,html){document.getElementById('modalTitle').textContent=title;document.getElementById('modalBody').innerHTML=html;document.getElementById('modal').classList.add('show');}
+function closeModal(){document.getElementById('modal').classList.remove('show');activeChatId=null;}
+function openComments(){openModal('Comments',`<div id="commentList">${state.comments.length?state.comments.map(c=>`<p>💬 ${escapeHtml(c)}</p>`).join(''):'<p class="muted">ገና ኮሜንት የለም።</p>'}</div><textarea id="newComment" placeholder="ኮሜንት ይጻፉ..."></textarea><button class="btn" onclick="addComment()">Post comment</button>`);}
+function addComment(){const v=document.getElementById('newComment').value.trim();if(!v)return;state.comments.push(v);saveState();addNotification('💬','New Comment','አዲስ ኮሜንት: "'+v+'"');closeModal();toast('ኮሜንት ተጨምሯል');}
+function openEditProfile(){openModal('Edit Profile',`<div style="text-align:center;margin-bottom:10px"><button class="btn secondary small" onclick="triggerProfilePhoto()">📷 የፕሮፋይል ፎቶ ስቀል / ቀይር</button></div><label>ስም</label><input id="editName" value="${escapeHtml(state.profileName)}"><label>Username</label><input id="editHandle" value="${escapeHtml(state.profileHandle)}"><label>Bio</label><textarea id="editBio">${escapeHtml(state.profileBio)}</textarea><button class="btn" style="width:100%" onclick="saveProfile()">Save changes</button>`);}
 function saveProfile(){
-  let n=document.getElementById('editName').value.trim(),
-      h=document.getElementById('editHandle').value.trim(),
-      b=document.getElementById('editBio').value.trim();
-  if(n)document.getElementById('profileName').textContent=n;
-  if(h)document.getElementById('profileHandle').textContent=h.startsWith('@')?h:'@'+h;
-  document.getElementById('profileBio').textContent=b;
-  renderProfileAvatar();
-  closeModal();
-  toast('Profile በDemo ተስተካክሏል');
+  const n=document.getElementById('editName').value.trim(),h=document.getElementById('editHandle').value.trim(),b=document.getElementById('editBio').value.trim();
+  if(n)state.profileName=n;if(h)state.profileHandle=h.startsWith('@')?h:'@'+h;state.profileBio=b;
+  saveState();renderProfile();closeModal();toast('Profile ተስተካክሏል');
 }
-
-function toggleSwitch(el,label){
-  el.classList.toggle('on');
-  toast(label+': '+(el.classList.contains('on')?'ON':'OFF'));
-}
-
+function toggleSwitch(el,label){el.classList.toggle('on');toast(label+': '+(el.classList.contains('on')?'ON':'OFF'));}
 function blockUser(){
-  let n=document.getElementById('blockName').value.trim();
-  if(!n){toast('Username ያስገቡ');return;}
-  if(!n.startsWith('@'))n='@'+n;
-  if(blocked.includes(n.toLowerCase())){toast('ይህ መለያ አስቀድሞ ታግዷል');return;}
-  blocked.push(n);
-  document.getElementById('blockName').value='';
-  renderBlocked();
-  toast(n+' ታግዷል (Demo)');
+  let n=document.getElementById('blockName').value.trim();if(!n){toast('Username ያስገቡ');return;}
+  if(!n.startsWith('@'))n='@'+n;if(state.blocked.some(x=>x.toLowerCase()===n.toLowerCase())){toast('አስቀድሞ ታግዷል');return;}
+  state.blocked.push(n);document.getElementById('blockName').value='';saveState();renderBlocked();toast(n+' ታግዷል');
 }
-
-function renderBlocked(){
-  document.getElementById('blockedList').innerHTML=blocked.length?blocked.map((n,i)=>`<div class="history-row"><b>${escapeHtml(n)}</b><button class="btn secondary" onclick="unblockUser(${i})">Unblock</button></div>`).join(''):'ማንም አልታገደም።';
-}
-
-function unblockUser(i){
-  blocked.splice(i,1);
-  renderBlocked();
-  toast('Block ተነስቷል');
-}
-
-function sendSupportReport(){
-  const msg=document.getElementById('supportMsg').value.trim();
-  if(!msg){toast('እባክዎ መልዕክትዎን ይጻፉ');return;}
-  document.getElementById('supportMsg').value='';
-  addNotification('ℹ️','Support Report','የድጋፍ መልዕክትዎ በDemo ተመዝግቧል።');
-  toast('Demo: መልዕክትዎ ተመዝግቧል');
-}
+function renderBlocked(){document.getElementById('blockedList').innerHTML=state.blocked.length?state.blocked.map((n,i)=>`<div class="history-row"><b>${escapeHtml(n)}</b><button class="btn secondary" onclick="unblockUser(${i})">Unblock</button></div>`).join(''):'ማንም አልታገደም።';}
+function unblockUser(i){state.blocked.splice(i,1);saveState();renderBlocked();toast('Block ተነስቷል');}
+function sendSupportReport(){const msg=document.getElementById('supportMsg').value.trim();if(!msg)return;document.getElementById('supportMsg').value='';addNotification('ℹ️','Support Report','መልዕክትዎ ተመዝግቧል።');toast('ተልኳል');}
+function addDemoCoins(n){state.coins+=n;saveState();updateCoins();addNotification('💎','Coins Added',n.toLocaleString()+' coins ተጨምረዋል።');toast(n.toLocaleString()+' coins ተጨምረዋል');}
 
 document.getElementById('giftGrid').innerHTML=gifts.map(g=>`<button class="gift" onclick="sendGift('${g[1]}','${g[0]}',${g[2]})"><span class="emoji">${g[0]}</span><b>${g[1]}</b><br><small>${g[2]} coins</small></button>`).join('');
-document.getElementById('coinGrid').innerHTML=coinPacks.map(n=>`<button class="coin" onclick="addDemoCoins(${n})"><span class="emoji">💎</span><b>${n.toLocaleString()} coins</b><br><small>Demo only</small></button>`).join('');
+document.getElementById('coinGrid').innerHTML=coinPacks.map(n=>`<button class="coin" onclick="addDemoCoins(${n})"><span class="emoji">💎</span><b>${n.toLocaleString()} coins</b><br><small>Add coins</small></button>`).join('');
 
-function addDemoCoins(n){
-  coins+=n;
-  updateCoins();
-  addNotification('💎','Coins Added',n.toLocaleString()+' Demo coins ወደ ሂሳብዎ ተጨምረዋል።');
-  toast(n.toLocaleString()+' Demo coins ተጨምረዋል');
-}
-
-updateCoins();
-renderEarnings();
-renderBlocked();
-renderInbox();
+function renderAll(){updateCoins();renderProfile();renderEarnings();renderBlocked();renderInbox();}
+renderAll();
 </script>
 </body>
 </html>
